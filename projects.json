@@ -151,7 +151,7 @@
  },
  {
   "id": "menuropeball",
-  "package": "menuropeball",
+  "package": "menuropeball", "menu": "Ropeball",
   "public": true,
   "released": true,
   "version": "1.1.0",
@@ -174,7 +174,7 @@
     ["Stays out of the way", "Clicks next to the ball go to the windows below."],
     ["Uses no network", "The app collects nothing."]
    ],
-   "note": "Runs on COSMIC, GNOME, KDE Plasma, Sway and Hyprland, and on X11 desktops such as Cinnamon and Xfce. It has been tried on COSMIC and with the window manager of GNOME 50.",
+   "note": "Runs on COSMIC, GNOME, KDE Plasma, Sway and Hyprland, and on X11 desktops with transparent windows, for example Cinnamon and Xfce. It has been tried on COSMIC and with the window manager of GNOME 50.",
    "gallery": [
     ["Set it up the way you like it", "Choose one of the nine toys, and how bouncy the ball and how long, stiff and colourful the rope should be. Everything takes effect at once."]
    ],
@@ -212,7 +212,7 @@
     ["Stört nicht", "Klicks neben den Ball gehen an die Fenster darunter."],
     ["Benutzt kein Netzwerk", "Die App sammelt nichts."]
    ],
-   "note": "Läuft unter COSMIC, GNOME, KDE Plasma, Sway und Hyprland sowie auf X11-Desktops wie Cinnamon und Xfce. Ausprobiert ist es unter COSMIC und mit dem Fenstermanager von GNOME 50.",
+   "note": "Läuft unter COSMIC, GNOME, KDE Plasma, Sway und Hyprland sowie auf X11-Desktops mit durchsichtigen Fenstern, zum Beispiel Cinnamon und Xfce. Ausprobiert ist es unter COSMIC und mit dem Fenstermanager von GNOME 50.",
    "gallery": [
     ["Stell es dir ein, wie du magst", "Wähle einen der neun Gegenstände, dazu Sprungkraft sowie Länge, Steifheit und Farbe des Seils. Alles wirkt sofort."]
    ],
