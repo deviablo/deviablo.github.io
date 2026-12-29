@@ -13,7 +13,7 @@
    ["mybackup-restore.png", 980, 680]
   ],
   "en": {
-   "name": "My Backup for Linux",
+   "name": "My Backup",
    "title": "My Backup: automatic backup for Linux to a drive or NAS",
    "lead": "Copies your folders every day to a second drive, a USB stick or a NAS. Without any cloud.",
    "alt": ["Main window of My Backup: everything is backed up", "Choosing the drive and the time", "History with a calendar of the last weeks", "Restoring files"],
@@ -44,7 +44,7 @@
    ]
   },
   "de": {
-   "name": "My Backup für Linux",
+   "name": "My Backup",
    "title": "My Backup: automatisches Backup für Linux auf Festplatte oder NAS",
    "lead": "Sichert deine Ordner jeden Tag auf eine zweite Festplatte, einen USB-Stick oder ein NAS. Ohne Cloud.",
    "alt": ["Hauptfenster von My Backup: alles ist gesichert", "Laufwerk und Uhrzeit auswählen", "Verlauf mit Kalender der letzten Wochen", "Dateien wiederherstellen"],
