@@ -22,7 +22,7 @@ T = {
    more="Learn more", deb="Download .deb", rpm="Download .rpm", hub="View on GitHub",
    systems=".deb for Ubuntu, Linux Mint, Pop!_OS and Debian, .rpm for Fedora and openSUSE.",
    systems_nomint=".deb for Ubuntu, Pop!_OS and Debian, .rpm for Fedora and openSUSE.",
-   does="What it does", inst="Installing", need="Requires GTK 4.14 and libadwaita 1.5, for example Ubuntu 24.04, Debian 13, Fedora 40 or later.",
+   does="What it does", look="A closer look", faq="Frequently asked questions", kinds="The nine toys", inst="Installing", need="Requires GTK 4.14 and libadwaita 1.5, for example Ubuntu 24.04, Debian 13, Fedora 40 or later.",
    step="Open the downloaded file with a double click and choose “Install”. If that does not work, run the command for your system:",
    lic="Open source under the MIT license.", other="Deutsch", missing="Page not found", home="To the start page",
    debs="Ubuntu, Linux Mint, Pop!_OS, Debian", bug="Report a problem"),
@@ -32,7 +32,7 @@ T = {
    more="Mehr erfahren", deb=".deb herunterladen", rpm=".rpm herunterladen", hub="Auf GitHub ansehen",
    systems=".deb für Ubuntu, Linux Mint, Pop!_OS und Debian, .rpm für Fedora und openSUSE.",
    systems_nomint=".deb für Ubuntu, Pop!_OS und Debian, .rpm für Fedora und openSUSE.",
-   does="Was die App kann", inst="Installieren", need="Benötigt GTK 4.14 und libadwaita 1.5, zum Beispiel ab Ubuntu 24.04, Debian 13 oder Fedora 40.",
+   does="Was die App kann", look="Genauer hingeschaut", faq="Häufige Fragen", kinds="Die neun Gegenstände", inst="Installieren", need="Benötigt GTK 4.14 und libadwaita 1.5, zum Beispiel ab Ubuntu 24.04, Debian 13 oder Fedora 40.",
    step="Öffne die heruntergeladene Datei mit einem Doppelklick und wähle „Installieren“. Klappt das nicht, führe den Befehl für dein System aus:",
    lic="Open Source unter der MIT-Lizenz.", other="English", missing="Seite nicht gefunden", home="Zur Startseite",
    debs="Ubuntu, Linux Mint, Pop!_OS, Debian", bug="Problem melden"),
@@ -146,14 +146,21 @@ def detail(p, lang):
         rows = [(debs, f"sudo apt install ~/Downloads/{deb}"), ("Fedora", f"sudo dnf install ~/Downloads/{rpm}"),
                 ("openSUSE", f"sudo zypper install --allow-unsigned-rpm ~/Downloads/{rpm}")]
         install = f'<p>{t["step"]}</p><br>' + "".join(f"<h3>{a}</h3><pre><code>{b}</code></pre>" for a, b in rows)
+    parts = [f'<h2>{t["does"]}</h2><div class="grid{" four" if len(d["features"]) == 7 else ""}">' + "".join(f"<div><h3>{e(a)}</h3><p>{e(b)}</p></div>" for a, b in d["features"]) + "</div>"]
+    rows = "".join(f'<div class="split{" flip" if i % 2 else ""}"><div><h3 class="big">{e(a)}</h3><p class="lead">{e(b)}</p></div>{image(p, lang, i + 1)}</div>'
+                   for i, (a, b) in enumerate(d["gallery"]))
+    parts.append(f'<h2>{t["look"]}</h2><div class="rows">{rows}</div>')
+    if "list" in d:
+        parts.append(f'<h2>{t["kinds"]}</h2><dl class="grid">' + "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in d["list"]) + "</dl>")
+    parts.append(f'<h2>{t["inst"]}</h2><p class="lead">{t["need"]}</p><p class="note">{e(d["note"])}</p><div class="install">{install}</div>')
+    parts.append(f'<h2>{t["faq"]}</h2><div class="faq">' + "".join(f"<details><summary>{e(a)}</summary><p>{e(b)}</p></details>" for a, b in d["faq"])
+                 + f'</div><div class="btns"><a class="btn" href="{HUB}/{p["id"]}/issues">{t["bug"]}</a></div>')
+    sections = "".join(f'<section class="band{" alt" if i % 2 else ""}"><div class="in">{x}</div></section>\n' for i, x in enumerate(parts))
     body = f'''<div class="split"><div><img class="icon" src="/assets/{p["id"]}.svg" alt="" width="72" height="72"><h1>{e(d["name"])}</h1>
 <p class="lead">{e(d["lead"])}</p>{buttons(p, lang)}{f'<p class="small">Version {p["version"]}. {t["systems" if mint else "systems_nomint"]}</p>' if p["released"] else ""}</div>{image(p, lang, 0, False)}</div>
 </header>
 <main>
-<section class="band"><div class="in"><h2>{t["does"]}</h2><div class="grid">{"".join(f"<div><h3>{e(a)}</h3><p>{e(b)}</p></div>" for a, b in d["features"])}</div></div></section>
-<section class="band alt"><div class="in split"><div><h2>{t["inst"]}</h2><p class="lead">{t["need"]}</p><p class="note">{e(d["note"])}</p>
-<div class="btns"><a class="btn" href="{HUB}/{p["id"]}/issues">{t["bug"]}</a></div></div>{image(p, lang, 1)}</div>{f'<div class="in" style="margin-top:40px">{install}</div>' if install else ""}</section>
-</main>'''
+{sections}</main>'''
     data = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": d["name"], "description": d["lead"],
             "url": SITE + url(lang, p["id"] + "/"), "operatingSystem": "Linux", "applicationCategory": p["category"],
             "image": f'{SITE}/assets/{p["images"][0][0]}', "license": "https://opensource.org/license/mit",

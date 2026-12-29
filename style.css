@@ -40,8 +40,18 @@ p{margin:0;max-width:62ch}
 .ticks li{padding:5px 0 5px 32px;position:relative}
 .ticks li::before{content:"";position:absolute;left:3px;top:10px;width:15px;height:8px;border:solid #3fb950;border-width:0 0 3px 3px;transform:rotate(-45deg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px 44px;margin-top:32px}
+@media(min-width:1150px){.four{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:32px}}
 .grid p,.note{color:var(--soft)}
 .note{margin-top:28px}
+.rows{display:grid;gap:clamp(40px,6vw,80px);margin-top:36px}
+.big{font-size:24px;line-height:1.2}
+dl{margin-bottom:0}dt{font-weight:700;font-size:19px}dd{margin:2px 0 0;color:var(--soft)}
+.install{margin-top:32px}
+.faq{margin-top:24px;border-top:1px solid var(--line);max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:14px 4px;font-weight:600;font-size:18px}
+.faq summary:hover{color:var(--act)}
+.faq p{padding:0 4px 18px 24px;color:var(--soft)}
 .tall{max-width:400px;margin:auto}
 pre{overflow-x:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:16px 18px;border-radius:6px;margin:8px 0 18px;font:15px/1.5 ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
 .small{font-size:15px;margin-top:14px}

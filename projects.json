@@ -1,13 +1,22 @@
 [
  {
-  "id": "mybackup", "package": "my-backup", "public": true, "released": true, "version": "1.0.1",
+  "id": "mybackup",
+  "package": "my-backup",
+  "public": true,
+  "released": true,
+  "version": "1.0.1",
   "category": "UtilitiesApplication",
-  "images": [["mybackup-overview.png", 980, 680], ["mybackup-restore.png", 980, 680]],
+  "images": [
+   ["mybackup-overview.png", 980, 680],
+   ["mybackup-setup.png", 980, 680],
+   ["mybackup-history.png", 980, 680],
+   ["mybackup-restore.png", 980, 680]
+  ],
   "en": {
    "name": "My Backup for Linux",
    "title": "My Backup: automatic backup for Linux to a drive or NAS",
    "lead": "Copies your folders every day to a second drive, a USB stick or a NAS. Without any cloud.",
-   "alt": ["Main window of My Backup: everything is backed up", "Restoring files in My Backup"],
+   "alt": ["Main window of My Backup: everything is backed up", "Choosing the drive and the time", "History with a calendar of the last weeks", "Restoring files"],
    "short": ["Set up in two steps", "Reads back and checks every copy", "Keeps deleted files for 30 days"],
    "features": [
     ["Setup in two steps", "Choose folders, choose a drive and a time, done."],
@@ -15,14 +24,30 @@
     ["Checks every copy", "Each written file is read back from the drive and compared."],
     ["30-day safety net", "Deleted files and older versions are kept for 30 days."],
     ["Runs by itself", "Starts after you sign in, catches up on missed backups and resumes interrupted ones."],
-    ["No proprietary format", "The backup consists of normal files you can open without the app."]],
-   "note": "Made for GNOME. It also works on COSMIC, Cinnamon and KDE Plasma. The backup is not encrypted: whoever has the drive can read the files."
+    ["No proprietary format", "The backup consists of normal files you can open without the app."],
+    ["Light and dark", "The app follows the setting of your desktop."]
+   ],
+   "note": "Made for GNOME. It also works on COSMIC, Cinnamon and KDE Plasma. The backup is not encrypted: whoever has the drive can read the files.",
+   "gallery": [
+    ["Choose a drive and a time", "Second drive, USB stick or NAS: the app shows what is there. After that it runs by itself."],
+    ["See what happened", "The calendar shows every day with a backup, the list shows what was new, changed or deleted."],
+    ["Get files back", "Look through your backup, search it, or restore everything at once. Deleted files are there too."]
+   ],
+   "faq": [
+    ["Can I open my backup without the app?", "Yes. The backup consists of normal files in normal folders. You can open them with any file manager, on any PC that can read the drive."],
+    ["Where can I save my backup?", "On a second hard drive, an external drive, a USB stick or a network drive, for example a NAS, a router or another PC."],
+    ["What happens if the PC is off at backup time?", "The app catches up on the missed backup after you sign in. An interrupted backup is resumed."],
+    ["How long are deleted files kept?", "30 days. The same goes for earlier versions of changed files. If the drive runs short of space, the oldest may go sooner."],
+    ["What is not backed up?", "Linux itself and the programs, symbolic links, empty folders, and the settings and caches of programs. You can add such folders by hand."],
+    ["Is the backup encrypted?", "No. Whoever has the drive can read the files, so keep it in a safe place."],
+    ["Does the app send data to the internet?", "No. There is no account, no advertising and no usage statistics. The app only looks for network drives in your home network while you choose a drive."]
+   ]
   },
   "de": {
    "name": "My Backup für Linux",
    "title": "My Backup: automatisches Backup für Linux auf Festplatte oder NAS",
    "lead": "Sichert deine Ordner jeden Tag auf eine zweite Festplatte, einen USB-Stick oder ein NAS. Ohne Cloud.",
-   "alt": ["Hauptfenster von My Backup: alles ist gesichert", "Dateien wiederherstellen in My Backup"],
+   "alt": ["Hauptfenster von My Backup: alles ist gesichert", "Laufwerk und Uhrzeit auswählen", "Verlauf mit Kalender der letzten Wochen", "Dateien wiederherstellen"],
    "short": ["In zwei Schritten eingerichtet", "Liest jede Kopie zurück und prüft sie", "Behält gelöschte Dateien 30 Tage"],
    "features": [
     ["Einrichtung in zwei Schritten", "Ordner auswählen, Laufwerk und Uhrzeit festlegen, fertig."],
@@ -30,19 +55,44 @@
     ["Prüft jede Kopie", "Jede geschriebene Datei wird vom Laufwerk zurückgelesen und verglichen."],
     ["30 Tage Sicherheitsnetz", "Gelöschte Dateien und alte Versionen bleiben 30 Tage erhalten."],
     ["Läuft von allein", "Startet nach dem Anmelden, holt verpasste Sicherungen nach und setzt unterbrochene fort."],
-    ["Kein eigenes Format", "Das Backup besteht aus normalen Dateien und ist auch ohne die App lesbar."]],
-   "note": "Gemacht für GNOME. Die App läuft auch unter COSMIC, Cinnamon und KDE Plasma. Das Backup ist nicht verschlüsselt: Wer das Laufwerk hat, kann die Dateien lesen."
+    ["Kein eigenes Format", "Das Backup besteht aus normalen Dateien und ist auch ohne die App lesbar."],
+    ["Hell und dunkel", "Die App richtet sich nach der Einstellung deines Desktops."]
+   ],
+   "note": "Gemacht für GNOME. Die App läuft auch unter COSMIC, Cinnamon und KDE Plasma. Das Backup ist nicht verschlüsselt: Wer das Laufwerk hat, kann die Dateien lesen.",
+   "gallery": [
+    ["Laufwerk und Uhrzeit wählen", "Zweite Festplatte, USB-Stick oder NAS: Die App zeigt, was da ist. Danach läuft sie von allein."],
+    ["Sehen, was passiert ist", "Der Kalender zeigt jeden Tag mit Sicherung, die Liste, was neu, geändert oder gelöscht war."],
+    ["Dateien zurückholen", "Stöbere im Backup, durchsuche es oder stelle alles auf einmal wieder her. Auch Gelöschtes ist dabei."]
+   ],
+   "faq": [
+    ["Kann ich mein Backup auch ohne die App öffnen?", "Ja. Das Backup besteht aus normalen Dateien in normalen Ordnern. Du kannst sie mit jedem Dateimanager öffnen, an jedem PC, der das Laufwerk lesen kann."],
+    ["Wohin kann ich sichern?", "Auf eine zweite Festplatte, eine externe Festplatte, einen USB-Stick oder ein Netzlaufwerk, zum Beispiel ein NAS, eine FRITZ!Box oder einen anderen PC."],
+    ["Was passiert, wenn der PC zur Sicherungszeit aus ist?", "Die App holt die verpasste Sicherung nach dem Anmelden nach. Eine unterbrochene Sicherung setzt sie fort."],
+    ["Wie lange bleiben gelöschte Dateien erhalten?", "30 Tage. Das gilt auch für frühere Fassungen geänderter Dateien. Wird der Platz knapp, können die ältesten früher verschwinden."],
+    ["Was wird nicht gesichert?", "Linux selbst und die Programme, Verknüpfungen, leere Ordner sowie Einstellungen und Zwischenspeicher von Programmen. Solche Ordner kannst du von Hand hinzufügen."],
+    ["Ist das Backup verschlüsselt?", "Nein. Wer das Laufwerk hat, kann die Dateien lesen. Bewahre es also sicher auf."],
+    ["Schickt die App Daten ins Internet?", "Nein. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik. Nur während du ein Laufwerk auswählst, sucht die App in deinem Heimnetz nach Netzlaufwerken."]
+   ]
   }
  },
  {
-  "id": "myftp", "package": "my-ftp", "public": true, "released": true, "version": "1.0.0",
+  "id": "myftp",
+  "package": "my-ftp",
+  "public": true,
+  "released": true,
+  "version": "1.0.0",
   "category": "UtilitiesApplication",
-  "images": [["myftp-server.png", 980, 680], ["myftp-overview.png", 1024, 768]],
+  "images": [
+   ["myftp-server.png", 1024, 720],
+   ["myftp-overview.png", 1024, 720],
+   ["myftp-upload.png", 1024, 720],
+   ["myftp-replace.png", 1024, 720]
+  ],
   "en": {
    "name": "My FTP",
    "title": "My FTP: simple SFTP, FTPS and FTP client for Linux",
    "lead": "Your PC on the left, the server on the right. A simple client for SFTP, FTPS and FTP.",
-   "alt": ["My FTP with the PC on the left and the server on the right", "Saved servers in My FTP"],
+   "alt": ["My FTP with the PC on the left and the server on the right", "Saved servers in My FTP", "Files being uploaded, with progress and speed", "Question whether to replace a file that already exists"],
    "short": ["Drag files from side to side", "Edit server files in your own editor", "Resumes interrupted transfers"],
    "features": [
     ["Two halves", "Drag files from one side to the other, or in from your file manager."],
@@ -50,14 +100,29 @@
     ["Encrypted first", "Tries SFTP, then FTPS. Unencrypted FTP is only used when you choose it."],
     ["Goes on after an interruption", "It reconnects and continues where it was."],
     ["Asks before it trusts", "A new SFTP server shows its fingerprint. If it changes later, the connection is refused."],
-    ["Passwords in the keyring", "They are kept by your desktop, never in a file."]],
-   "note": "Made for GNOME. It follows the colours of other desktops as long as they are readable."
+    ["Passwords in the keyring", "They are kept by your desktop, never in a file."],
+    ["Light and dark", "The app follows the setting of your desktop."]
+   ],
+   "note": "Made for GNOME. It follows the colours of other desktops as long as they are readable.",
+   "gallery": [
+    ["All your servers at a glance", "One click connects you. Servers without encryption are clearly marked."],
+    ["Always know how far it is", "Progress, speed and the time left are at the bottom, and you can carry on in the meantime."],
+    ["Nothing is overwritten by accident", "If a file is already there, the app shows both versions and lets you decide."]
+   ],
+   "faq": [
+    ["What is the difference between SFTP, FTPS and FTP?", "SFTP and FTPS encrypt your password and files on the way, plain FTP does not. My FTP tries SFTP first, then FTPS, and uses plain FTP only if you choose it."],
+    ["Where are my passwords stored?", "In the keyring of your desktop, never in a file. Without a keyring the app does not store them and asks every time."],
+    ["Can I sign in with an SSH key?", "Yes, you can choose a key file for a server instead of a password."],
+    ["What happens if the connection breaks?", "The app reconnects and continues where it was. The old file on the server is replaced only when the new one is complete, unless the server does not allow that."],
+    ["Can I edit a file directly on the server?", "Yes. It opens in your own editor, and every time you save, the app uploads it."],
+    ["Does the app send data to anyone else?", "No. It connects only to the servers you enter. There is no account, no advertising and no usage statistics."]
+   ]
   },
   "de": {
    "name": "My FTP",
    "title": "My FTP: einfacher SFTP-, FTPS- und FTP-Client für Linux",
    "lead": "Links dein PC, rechts der Server. Ein einfacher Client für SFTP, FTPS und FTP.",
-   "alt": ["My FTP mit dem PC links und dem Server rechts", "Gespeicherte Server in My FTP"],
+   "alt": ["My FTP mit dem PC links und dem Server rechts", "Gespeicherte Server in My FTP", "Dateien werden hochgeladen, mit Fortschritt und Tempo", "Frage, ob eine vorhandene Datei ersetzt werden soll"],
    "short": ["Dateien einfach hinüberziehen", "Serverdateien im eigenen Editor bearbeiten", "Setzt unterbrochene Übertragungen fort"],
    "features": [
     ["Zwei Hälften", "Zieh Dateien von einer Seite auf die andere oder aus dem Dateimanager herein."],
@@ -65,43 +130,111 @@
     ["Verschlüsselt zuerst", "Versucht SFTP, dann FTPS. Unverschlüsseltes FTP gibt es nur, wenn du es auswählst."],
     ["Macht nach einer Unterbrechung weiter", "Verbindet sich neu und setzt dort fort, wo er war."],
     ["Fragt, bevor er vertraut", "Ein neuer SFTP-Server zeigt seinen Fingerabdruck. Ändert der sich später, wird die Verbindung abgelehnt."],
-    ["Passwörter im Schlüsselbund", "Dein Desktop bewahrt sie auf, nie eine Datei."]],
-   "note": "Gemacht für GNOME. Auf anderen Desktops übernimmt die App deren Farben, solange sie lesbar sind."
+    ["Passwörter im Schlüsselbund", "Dein Desktop bewahrt sie auf, nie eine Datei."],
+    ["Hell und dunkel", "Die App richtet sich nach der Einstellung deines Desktops."]
+   ],
+   "note": "Gemacht für GNOME. Auf anderen Desktops übernimmt die App deren Farben, solange sie lesbar sind.",
+   "gallery": [
+    ["Alle Server im Blick", "Ein Klick verbindet dich. Server ohne Verschlüsselung sind deutlich markiert."],
+    ["Immer sehen, wie weit es ist", "Fortschritt, Tempo und Restzeit stehen unten, und du kannst währenddessen weiterarbeiten."],
+    ["Nichts wird aus Versehen überschrieben", "Gibt es eine Datei schon, zeigt die App beide Fassungen und lässt dich entscheiden."]
+   ],
+   "faq": [
+    ["Was ist der Unterschied zwischen SFTP, FTPS und FTP?", "SFTP und FTPS verschlüsseln Passwort und Dateien unterwegs, einfaches FTP nicht. My FTP versucht zuerst SFTP, dann FTPS, und nutzt einfaches FTP nur, wenn du es auswählst."],
+    ["Wo werden meine Passwörter gespeichert?", "Im Schlüsselbund deines Desktops, nie in einer Datei. Ohne Schlüsselbund speichert die App sie nicht und fragt jedes Mal."],
+    ["Kann ich mich mit einem SSH-Schlüssel anmelden?", "Ja, du kannst für einen Server eine Schlüsseldatei statt eines Passworts auswählen."],
+    ["Was passiert, wenn die Verbindung abbricht?", "Die App verbindet sich neu und macht dort weiter, wo sie war. Die alte Datei auf dem Server wird erst ersetzt, wenn die neue vollständig ist, außer der Server erlaubt das nicht."],
+    ["Kann ich eine Datei direkt auf dem Server bearbeiten?", "Ja. Sie öffnet sich in deinem eigenen Editor, und bei jedem Speichern lädt die App sie hoch."],
+    ["Schickt die App Daten an andere?", "Nein. Sie verbindet sich nur mit den Servern, die du einträgst. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik."]
+   ]
   }
  },
  {
-  "id": "menuropeball", "package": "menuropeball", "public": true, "released": true, "version": "1.0.0",
+  "id": "menuropeball",
+  "package": "menuropeball",
+  "public": true,
+  "released": true,
+  "version": "1.1.0",
   "category": "EntertainmentApplication",
-  "images": [["menuropeball-toys.png", 1800, 900], ["menuropeball-settings.png", 976, 1636]],
+  "images": [
+   ["menuropeball-toys.png", 1800, 900],
+   ["menuropeball-settings.png", 976, 1636]
+  ],
   "en": {
    "name": "MenuRopeBall",
    "title": "MenuRopeBall: a ball on a rope for your Linux desktop",
    "lead": "A ball on a rope that hangs over your Linux desktop. Drag it, swing it, throw it, cut it off.",
    "alt": ["The nine toys on their ropes, from table tennis ball to car tyre", "Settings of MenuRopeBall"],
-   "short": ["Nine toys, each with its own physics", "A right click cuts the rope", "Not for GNOME: COSMIC, KDE Plasma, Sway, Hyprland"],
+   "short": ["Nine toys, each with its own physics", "A right click cuts the rope", "For GNOME, COSMIC, KDE Plasma and more"],
    "features": [
     ["Nine toys", "From table tennis ball to car tyre, each with its own size and physics."],
     ["Drag and throw", "Hold the ball with the left mouse button and let go to throw it."],
     ["Cut the rope", "A right click on the ball, and it drops and rolls out of the screen."],
     ["Your kind of rope", "Bounce, length, stiffness and colour are up to you."],
     ["Stays out of the way", "Clicks next to the ball go to the windows below."],
-    ["Uses no network", "The app collects nothing."]],
-   "note": "Needs COSMIC, KDE Plasma, Sway or Hyprland with Wayland. It does not run on GNOME. So far it has only been tried on COSMIC. This is not the macOS app MenuRopeBall by Max Schneider, from which the idea comes. It is written from scratch for Linux and not connected with it."
+    ["Uses no network", "The app collects nothing."]
+   ],
+   "note": "Runs on COSMIC, GNOME, KDE Plasma, Sway and Hyprland, and on X11 desktops such as Cinnamon and Xfce. It has been tried on COSMIC and with the window manager of GNOME 50.",
+   "gallery": [
+    ["Set it up the way you like it", "Choose one of the nine toys, and how bouncy the ball and how long, stiff and colourful the rope should be. Everything takes effect at once."]
+   ],
+   "list": [
+    ["Table tennis ball", "hardly weighs anything, jumps well, the air stops it soon"],
+    ["Tennis ball", "the felt brakes it in the air and on the floor"],
+    ["Basketball", "jumps highest"],
+    ["Football", "a little lighter, jumps less"],
+    ["Billiard ball", "small and heavy, hardly jumps, but rolls and rolls"],
+    ["Balloon", "sinks slowly, no throw takes it far"],
+    ["Yo-yo", "runs up and down its string"],
+    ["Donut", "lands with a plop"],
+    ["Car tyre", "big and heavy, pulls the rope down"]
+   ],
+   "faq": [
+    ["Does it run on Ubuntu and Fedora with GNOME?", "Yes, since version 1.1. The icon in the panel needs the extension AppIndicator Support there. Ubuntu has it built in, Fedora does not."],
+    ["The ball is gone. How do I get it back?", "Click the icon in the panel with the right mouse button and show the ball. If you see no icon, simply start Ropeball again."],
+    ["Does the ball get in the way while I work?", "Clicks next to the ball go to the windows below. You can hide it at any time with the icon in the panel."],
+    ["Is the ball visible during films?", "On GNOME and X11 desktops it also stays above full-screen windows. Hide it or quit it for a film."],
+    ["Does it work with several screens or a touchscreen?", "The ball stays on one screen. Touchscreens are not supported."],
+    ["Does the app collect data?", "No. It does not use the network at all."]
+   ]
   },
   "de": {
    "name": "MenuRopeBall",
    "title": "MenuRopeBall: ein Ball am Seil für deinen Linux-Desktop",
    "lead": "Ein Ball am Seil, der über deinem Linux-Desktop hängt. Zieh ihn, schwing ihn, wirf ihn, schneide ihn ab.",
    "alt": ["Die neun Gegenstände an ihren Seilen, vom Tischtennisball bis zum Autoreifen", "Einstellungen von MenuRopeBall"],
-   "short": ["Neun Gegenstände mit eigener Physik", "Ein Rechtsklick schneidet das Seil durch", "Nicht für GNOME: COSMIC, KDE Plasma, Sway, Hyprland"],
+   "short": ["Neun Gegenstände mit eigener Physik", "Ein Rechtsklick schneidet das Seil durch", "Für GNOME, COSMIC, KDE Plasma und mehr"],
    "features": [
     ["Neun Gegenstände", "Vom Tischtennisball bis zum Autoreifen, jeder mit eigener Größe und Physik."],
     ["Ziehen und werfen", "Mit der linken Maustaste festhalten und zum Werfen loslassen."],
     ["Seil durchschneiden", "Ein Rechtsklick auf den Ball, und er fällt und rollt aus dem Bildschirm."],
     ["Dein Seil", "Sprungkraft, Länge, Steifheit und Farbe bestimmst du."],
     ["Stört nicht", "Klicks neben den Ball gehen an die Fenster darunter."],
-    ["Benutzt kein Netzwerk", "Die App sammelt nichts."]],
-   "note": "Benötigt COSMIC, KDE Plasma, Sway oder Hyprland mit Wayland. Unter GNOME läuft es nicht. Ausprobiert ist es bisher nur unter COSMIC. Dies ist nicht die macOS-App MenuRopeBall von Max Schneider, von der die Idee stammt. Das Projekt ist für Linux von Grund auf neu geschrieben und steht nicht damit in Verbindung."
+    ["Benutzt kein Netzwerk", "Die App sammelt nichts."]
+   ],
+   "note": "Läuft unter COSMIC, GNOME, KDE Plasma, Sway und Hyprland sowie auf X11-Desktops wie Cinnamon und Xfce. Ausprobiert ist es unter COSMIC und mit dem Fenstermanager von GNOME 50.",
+   "gallery": [
+    ["Stell es dir ein, wie du magst", "Wähle einen der neun Gegenstände, dazu Sprungkraft sowie Länge, Steifheit und Farbe des Seils. Alles wirkt sofort."]
+   ],
+   "list": [
+    ["Tischtennisball", "wiegt kaum etwas, springt gut, die Luft bremst ihn schnell"],
+    ["Tennisball", "der Filz bremst ihn in der Luft und am Boden"],
+    ["Basketball", "springt am höchsten"],
+    ["Fußball", "etwas leichter, springt weniger"],
+    ["Billardkugel", "klein und schwer, springt kaum, rollt aber sehr lange"],
+    ["Luftballon", "sinkt langsam, fliegt nie weit"],
+    ["Jo-Jo", "läuft an der Schnur auf und ab"],
+    ["Donut", "plumpst"],
+    ["Autoreifen", "groß und schwer, dehnt das Seil"]
+   ],
+   "faq": [
+    ["Läuft es unter Ubuntu und Fedora mit GNOME?", "Ja, seit Version 1.1. Das Symbol in der Leiste braucht dort die Erweiterung AppIndicator Support. Bei Ubuntu ist sie dabei, bei Fedora nicht."],
+    ["Der Ball ist weg. Wie bekomme ich ihn zurück?", "Klicke mit der rechten Maustaste auf das Symbol in der Leiste und blende den Ball ein. Siehst du kein Symbol, starte Ropeball einfach noch einmal."],
+    ["Stört der Ball beim Arbeiten?", "Klicks neben den Ball gehen an die Fenster darunter. Über das Symbol in der Leiste kannst du ihn jederzeit ausblenden."],
+    ["Ist der Ball auch bei Filmen zu sehen?", "Unter GNOME und auf X11-Desktops bleibt er auch über Vollbildfenstern sichtbar. Blende ihn für einen Film aus oder beende ihn."],
+    ["Funktioniert es mit mehreren Bildschirmen oder Touchscreen?", "Der Ball bleibt auf einem Bildschirm. Touchscreens werden nicht unterstützt."],
+    ["Sammelt die App Daten?", "Nein. Sie benutzt gar kein Netzwerk."]
+   ]
   }
  }
 ]
