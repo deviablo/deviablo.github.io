@@ -3,6 +3,7 @@
 Source of <https://deviablo.github.io>, in English and German.
 
 - `projects.json`: the projects and all their texts
+- `hero.svg`: the picture on the start page
 - `build.py`: builds the pages, needs only Python 3.9 or later
 - `docs/`: the finished website, served by GitHub Pages
 

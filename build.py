@@ -41,21 +41,6 @@ T = {
 def url(lang, path=""):
     return ("/de/" if lang == "de" else "/") + path
 
-def slab(y, a, b, extra=""):
-    return (f'<g transform="matrix(.866 .5 -.866 .5 220 {y})"><rect width="190" height="190" rx="36" fill="url(#{a})"/>'
-            f'<rect x="2" y="2" width="186" height="186" rx="34" fill="none" stroke="#fff" stroke-opacity="{b}" stroke-width="4"/>{extra}</g>')
-
-def stack():
-    colours = dict(o="#ffc3a3,#f08a62", p="#cdb6ff,#8f6fe0", g="#8df0cf,#2fae9d", b="#9ad2ff,#3f8bff", w="#ffffff,#c3d5ea")
-    defs = "".join('<linearGradient id="%s" x2="1" y2="1"><stop stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
-                   % (k, *v.split(",")) for k, v in colours.items())
-    base = "".join(f'<g transform="matrix(.866 .5 -.866 .5 220 {y})"><rect width="190" height="190" rx="36" fill="#7f9fc9"/></g>' for y in range(294, 264, -3))
-    shadow = '<g transform="matrix(.866 .5 -.866 .5 220 296)"><rect x="-12" y="-12" width="230" height="230" rx="46" fill="#010409" fill-opacity=".7"/></g>'
-    lamp = '<rect x="26" y="112" width="13" height="56" rx="6.500" fill="#7f9fc9"/><circle cx="158" cy="158" r="13" fill="#1fd37e"/>'
-    arrow = '<path d="M130 130 62 62M62 112V62h50" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>'
-    return ('<svg class="stack" viewBox="0 0 440 510" aria-hidden="true"><defs>' + defs + "</defs>" + shadow + base + slab(264, "w", .9, lamp)
-            + slab(204, "b", .6) + slab(146, "g", .6) + slab(88, "p", .6) + slab(30, "o", .7, arrow) + "</svg>")
-
 def files(p):
     base = f'{HUB}/{p["id"]}/releases/download/v{p["version"]}/'
     return f'{p["package"]}_{p["version"]}_amd64.deb', f'{p["package"]}-{p["version"]}-1.x86_64.rpm', base
@@ -121,8 +106,9 @@ def page(lang, path, title, desc, img, body, data=None):
 
 def home(lang):
     t = T[lang]
+    art = (ROOT / "hero.svg").read_text("utf-8")
     body = f'''<div class="split"><div><h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p>
-<div class="btns"><a class="btn" href="#apps">{t["see"]}</a><a class="btn two" href="{HUB}">{t["gh"]}</a></div></div>{stack()}</div>
+<div class="btns"><a class="btn" href="#apps">{t["see"]}</a><a class="btn two" href="{HUB}">{t["gh"]}</a></div></div>{art}</div>
 </header>
 <main id="apps">'''
     for i, p in enumerate(projects):

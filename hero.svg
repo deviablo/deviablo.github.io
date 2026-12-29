@@ -1,0 +1,47 @@
+<svg class="art" viewBox="0 0 560 480" aria-hidden="true">
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#56627f"/><stop offset=".45" stop-color="#2b3347"/><stop offset="1" stop-color="#171c28"/></linearGradient>
+<linearGradient id="be" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c5d4ea"/></linearGradient>
+<linearGradient id="or" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc555"/><stop offset="1" stop-color="#f08a24"/></linearGradient>
+<clipPath id="bc"><path d="M390 150c-58 0-84 44-86 98-2 40-34 72-34 122 0 56 48 82 120 82s120-26 120-82c0-50-32-82-34-122-2-54-28-98-86-98z"/></clipPath>
+</defs>
+<!-- Window behind: the history of a project with branches -->
+<g>
+<rect x="222" y="26" width="312" height="236" rx="12" fill="#010409" fill-opacity=".5" transform="translate(6 10)"/>
+<rect x="222" y="26" width="312" height="236" rx="12" fill="#151b23" stroke="#3d444d" stroke-width="2"/>
+<path d="M223 60h310" stroke="#3d444d" stroke-width="2"/>
+<g fill="#59636e"><circle cx="242" cy="43" r="5"/><circle cx="259" cy="43" r="5"/><circle cx="276" cy="43" r="5"/></g>
+<g fill="none" stroke-width="5" stroke-linecap="round"><path d="M250 110h260" stroke="#4493f8"/><path d="M290 110c18 0 16-28 36-28h92c20 0 18 28 36 28" stroke="#3fb950"/></g>
+<g stroke="#151b23" stroke-width="3"><circle cx="250" cy="110" r="9" fill="#4493f8"/><circle cx="290" cy="110" r="9" fill="#4493f8"/><circle cx="346" cy="82" r="9" fill="#3fb950"/><circle cx="398" cy="82" r="9" fill="#3fb950"/><circle cx="372" cy="110" r="9" fill="#4493f8"/><circle cx="454" cy="110" r="10" fill="#a371f7"/><circle cx="510" cy="110" r="9" fill="#4493f8"/></g>
+</g>
+<!-- Terminal -->
+<g>
+<rect x="18" y="128" width="330" height="222" rx="12" fill="#010409" fill-opacity=".6" transform="translate(6 12)"/>
+<rect x="18" y="128" width="330" height="222" rx="12" fill="#010409" stroke="#3d444d" stroke-width="2"/>
+<path d="M19 162v-22a11 11 0 0 1 11-11h306a11 11 0 0 1 11 11v22z" fill="#212830"/>
+<g><circle cx="38" cy="146" r="6" fill="#f85149"/><circle cx="58" cy="146" r="6" fill="#d29922"/><circle cx="78" cy="146" r="6" fill="#3fb950"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" fill="#f0f6fc">
+<text x="38" y="196"><tspan fill="#3fb950">$</tspan> uname -o</text><text x="38" y="223" fill="#9198a1">GNU/Linux</text>
+<text x="38" y="258"><tspan fill="#3fb950">$</tspan> cat LICENSE</text><text x="38" y="285" fill="#9198a1">Use it. Change it.</text><text x="38" y="309" fill="#9198a1">Share it.</text></g>
+<rect x="38" y="323" width="10" height="17" fill="#3fb950"/>
+</g>
+<!-- Penguin -->
+<g>
+<ellipse cx="392" cy="452" rx="150" ry="17" fill="#010409" fill-opacity=".75"/>
+<path d="M300 268c-34 14-62 46-68 86-2 12 10 18 20 10 22-18 46-32 60-52z" fill="url(#bd)" stroke="#6b7a9c" stroke-width="2"/>
+<path d="M478 262c30-6 52-32 58-70 2-13 17-14 21-2 13 48-17 106-66 124z" fill="#1b2130" stroke="#4b5875" stroke-width="2"/>
+<path d="M390 150c-58 0-84 44-86 98-2 40-34 72-34 122 0 56 48 82 120 82s120-26 120-82c0-50-32-82-34-122-2-54-28-98-86-98z" fill="url(#bd)" stroke="#6b7a9c" stroke-width="2"/>
+<g clip-path="url(#bc)">
+<path d="M390 276c-56 0-86 42-86 98 0 50 34 74 86 74s86-24 86-74c0-56-30-98-86-98z" fill="url(#be)"/>
+<path d="M440 292c22 18 36 46 36 82 0 50-34 74-86 74-14 0-27-2-38-5 60-6 100-50 88-151z" fill="#8fa9cc" fill-opacity=".45"/>
+<ellipse cx="364" cy="218" rx="31" ry="36" fill="#f1f6fd"/><ellipse cx="416" cy="218" rx="31" ry="36" fill="#f1f6fd"/>
+<path d="M340 238c10 34 90 34 100 0z" fill="#f1f6fd"/>
+</g>
+<g fill="#0d1117"><ellipse cx="371" cy="216" rx="11" ry="14"/><ellipse cx="409" cy="216" rx="11" ry="14"/></g>
+<g fill="#fff"><circle cx="367" cy="210" r="4.500"/><circle cx="405" cy="210" r="4.500"/></g>
+<path d="M390 230c16 0 30 7 30 14 0 9-16 22-30 22s-30-13-30-22c0-7 14-14 30-14z" fill="url(#or)"/>
+<path d="M362 245c18 7 38 7 56 0" fill="none" stroke="#a85510" stroke-width="3" stroke-linecap="round"/>
+<g fill="url(#or)"><path d="M300 452c-8-20 12-34 34-32 26 2 44 16 40 32-2 8-12 10-22 10h-32c-10 0-17-3-20-10z"/><path d="M482 452c8-20-12-34-34-32-26 2-44 16-40 32 2 8 12 10 22 10h32c10 0 17-3 20-10z"/></g>
+<g fill="none" stroke="#a85510" stroke-width="3" stroke-linecap="round" stroke-opacity=".7"><path d="M324 446v12M346 446v12M436 446v12M458 446v12"/></g>
+</g>
+</svg>
