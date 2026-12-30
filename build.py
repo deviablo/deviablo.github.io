@@ -16,8 +16,8 @@ OUT = ROOT / ("preview" if ALL else "docs")
 projects = [p for p in json.loads((ROOT / "projects.json").read_text("utf-8")) if ALL or p["public"]]
 
 T = {
- "en": dict(title="Free apps for the Linux desktop", h1="Apps that are yours.",
-   desc="Free, open source apps for Linux: ",
+ "en": dict(title="Deviablo: free open source apps that are yours", h1="Apps that are yours.",
+   desc="Free, open source and without an account. For Linux, Android and your own server: ",
    lead="Free, open source and without an account. For Linux, Android and your own server.", see="See the apps", gh="All on GitHub",
    more="Learn more", deb="Download .deb", rpm="Download .rpm", hub="View on GitHub",
    systems=".deb for Ubuntu, Linux Mint, Pop!_OS and Debian, .rpm for Fedora and openSUSE.",
@@ -26,8 +26,8 @@ T = {
    step="Open the downloaded file with a double click and choose “Install”. If that does not work, run the command for your system:",
    lic="Open source under the MIT license.", other="Deutsch", missing="Page not found", home="To the start page",
    debs="Ubuntu, Linux Mint, Pop!_OS, Debian", bug="Report a problem"),
- "de": dict(title="Kostenlose Apps für den Linux-Desktop", h1="Apps, die dir gehören.",
-   desc="Kostenlose Open-Source-Apps für Linux: ",
+ "de": dict(title="Deviablo: Kostenlose Open-Source-Apps, die dir gehören", h1="Apps, die dir gehören.",
+   desc="Kostenlos, Open Source und ohne Konto. Für Linux, Android und deinen eigenen Server: ",
    lead="Kostenlos, Open Source und ohne Konto. Für Linux, Android und deinen eigenen Server.", see="Apps ansehen", gh="Alles auf GitHub",
    more="Mehr erfahren", deb=".deb herunterladen", rpm=".rpm herunterladen", hub="Auf GitHub ansehen",
    systems=".deb für Ubuntu, Linux Mint, Pop!_OS und Debian, .rpm für Fedora und openSUSE.",
