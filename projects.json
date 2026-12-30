@@ -4,7 +4,7 @@
   "package": "my-backup",
   "public": true,
   "released": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "UtilitiesApplication",
   "images": [
    ["mybackup-overview.png", 980, 680],
@@ -40,7 +40,7 @@
     ["How long are deleted files kept?", "30 days. The same goes for earlier versions of changed files. If the drive runs short of space, the oldest may go sooner."],
     ["What is not backed up?", "Linux itself and the programs, symbolic links, empty folders, and the settings and caches of programs. You can add such folders by hand."],
     ["Is the backup encrypted?", "No. Whoever has the drive can read the files, so keep it in a safe place."],
-    ["Does the app send data to the internet?", "No. There is no account, no advertising and no usage statistics. The app only looks for network drives in your home network while you choose a drive."]
+    ["Does the app collect data?", "No. There is no account, no advertising and no usage statistics. The app only goes online when you choose “Update” in the menu: then it asks GitHub for the number of the newest version. It does not download or install anything. In your home network it only looks for network drives while you choose a drive."]
    ]
   },
   "de": {
@@ -71,7 +71,7 @@
     ["Wie lange bleiben gelöschte Dateien erhalten?", "30 Tage. Das gilt auch für frühere Fassungen geänderter Dateien. Wird der Platz knapp, können die ältesten früher verschwinden."],
     ["Was wird nicht gesichert?", "Linux selbst und die Programme, Verknüpfungen, leere Ordner sowie Einstellungen und Zwischenspeicher von Programmen. Solche Ordner kannst du von Hand hinzufügen."],
     ["Ist das Backup verschlüsselt?", "Nein. Wer das Laufwerk hat, kann die Dateien lesen. Bewahre es also sicher auf."],
-    ["Schickt die App Daten ins Internet?", "Nein. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik. Nur während du ein Laufwerk auswählst, sucht die App in deinem Heimnetz nach Netzlaufwerken."]
+    ["Sammelt die App Daten?", "Nein. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik. Die App geht nur ins Internet, wenn du im Menü „Update“ wählst: Dann fragt sie GitHub nach der Nummer der neuesten Version. Sie lädt und installiert nichts. In deinem Heimnetz sucht sie nur nach Netzlaufwerken, während du ein Laufwerk auswählst."]
    ]
   }
  },
