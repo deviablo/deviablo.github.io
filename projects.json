@@ -1,5 +1,16 @@
 [
  {
+  "id": "myworkspace",
+  "package": "my-workspace",
+  "file": "myworkspace.json",
+  "web": true,
+  "public": true,
+  "released": true,
+  "version": "1.0.0",
+  "category": "BusinessApplication",
+  "license": "https://www.gnu.org/licenses/agpl-3.0.html"
+ },
+ {
   "id": "mybackup",
   "package": "my-backup",
   "public": true,
@@ -256,16 +267,5 @@
     ["Sammelt die App Daten?", "Nein. Sie geht nur ins Internet, wenn du im Menü des Symbols „Auf Updates prüfen“ wählst: Dann fragt sie GitHub nach der Nummer der neuesten Version. Sie lädt und installiert nichts."]
    ]
   }
- },
- {
-  "id": "myworkspace",
-  "package": "my-workspace",
-  "file": "myworkspace.json",
-  "web": true,
-  "public": true,
-  "released": true,
-  "version": "1.0.0",
-  "category": "BusinessApplication",
-  "license": "https://www.gnu.org/licenses/agpl-3.0.html"
  }
 ]
