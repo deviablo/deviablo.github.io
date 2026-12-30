@@ -1,0 +1,358 @@
+{
+ "images": [
+  ["myworkspace-calendar.jpg", 1280, 800],
+  ["myworkspace-plan.jpg", 1280, 800],
+  ["myworkspace-dark.jpg", 1280, 800],
+  ["myworkspace-review.jpg", 1280, 800],
+  ["myworkspace-mail.jpg", 1280, 800],
+  ["myworkspace-tasks.jpg", 1280, 800],
+  ["myworkspace-notes.jpg", 1280, 800],
+  ["myworkspace-app.jpg", 1280, 800],
+  ["myworkspace-phone-calendar.jpg", 683, 1477],
+  ["myworkspace-phone-tasks.jpg", 683, 1477],
+  ["myworkspace-phone-mail.jpg", 683, 1477],
+  ["myworkspace-solo.jpg", 1280, 800],
+  ["myworkspace-settings.jpg", 1280, 800],
+  ["myworkspace-signin.jpg", 1280, 800]
+ ],
+ "de": {
+  "name": "My Workspace",
+  "title": "My Workspace: E-Mail, Kalender und Aufgaben auf deinem eigenen Webspace",
+  "lead": "E-Mail, Kalender, Aufgaben, Kontakte und Notizen für dich allein oder für Teams bis 10 Personen. Auf deinem eigenen Webspace, ohne fremde Cloud.",
+  "soon": "Die erste Version ist fast fertig",
+  "small": {"soon": "Das Paket zum Herunterladen erscheint auf GitHub. Kostenlos und freie Software, auf Deutsch und Englisch.", "released": "Für Webspace mit PHP 8.4 und einer Datenbank. Kostenlos und freie Software, auf Deutsch und Englisch."},
+  "os": "Alle, im Browser",
+  "short": ["Gemeinsam planen, jeder für sich erledigen, gemeinsam abschließen", "Im Browser oder als App auf Handy, Tablet und PC", "Läuft auf gewöhnlichem Webspace für ein paar Euro im Monat"],
+  "alt": [
+   "Kalender in der Wochenansicht, daneben die offenen Aufgaben",
+   "Planung eines Sprints: links das Backlog, daneben eine Spalte für jede Person",
+   "Kalender im dunklen Design, mit Aufgaben zum Einplanen",
+   "Rückblick am letzten Tag: 5 von 8 Aufgaben geschafft, Dauerbrenner und die letzten fünf Sprints",
+   "Gemeinsames Postfach mit einer übernommenen E-Mail",
+   "Laufender Sprint mit erledigten und offenen Aufgaben",
+   "Geteilte Notiz mit Überschrift und Liste",
+   "Einstellungen zum Installieren als App auf allen Geräten",
+   "Kalender am Handy als fortlaufende Tagesliste",
+   "Aufgaben am Handy",
+   "E-Mail am Handy",
+   "Planung für eine Person: links das Backlog, rechts die eigene Woche",
+   "Einstellungen mit den zehn Plätzen für das Team",
+   "Einstellungen zur Anmeldung: Passwort, Authenticator-App, Passkeys und Notfallcodes"
+  ],
+  "sections": [
+   {
+    "id": "areas", "nav": "Bereiche",
+    "title": "Alles, was du jeden Tag brauchst, an einem Ort",
+    "lead": "Fünf Bereiche, die zusammengehören: Aus einer E-Mail wird eine Aufgabe, aus der Aufgabe eine feste Zeit im Kalender. Beides bleibt verknüpft, und eine Suche findet alles.",
+    "blocks": [
+     {"rows": [
+      {"h": "E-Mail", "p": "Deine eigenen Postfächer und gemeinsame wie info@, übersichtlich als Unterhaltungen.", "img": "myworkspace-mail.jpg",
+       "ticks": ["Bei gemeinsamen Postfächern steht an jeder Mail, wer dran ist", "„Übernehmen“ und „Erledigt“ gelten für alle", "Mit einem Klick wird aus einer Mail eine Aufgabe oder ein Termin", "Regeln sortieren neue Mails von selbst in Ordner"]},
+      {"h": "Kalender", "p": "Woche, Monat und am Handy eine fortlaufende Tagesliste. Deine Aufgaben warten gleich daneben.", "img": "myworkspace-calendar.jpg",
+       "ticks": ["Serien, Erinnerungen und Zeit davor und danach", "Gäste per E-Mail einladen, sie antworten über einen Link", "Terminlinks, über die sich andere selbst einen freien Termin buchen", "Homeoffice und Abwesenheit mit einem Klick, ohne Grund", "Abonnierte Kalender, Geburtstage und deutsche Feiertage je Bundesland"]},
+      {"h": "Aufgaben", "p": "Eine gemeinsame Sammlung und für jede Person eine Spalte. Wie der Rhythmus dahinter funktioniert, steht im nächsten Kapitel.", "img": "myworkspace-tasks.jpg",
+       "ticks": ["Sprints über eine oder zwei Wochen", "Zusätzliche Aufgaben, die nur dir gehören"]},
+      {"h": "Notizen", "p": "Nur für dich oder geteilt, mit Überschriften, Bildern und Tabellen.", "img": "myworkspace-notes.jpg",
+       "ticks": ["Geteilte Notizen könnt ihr zusammen bearbeiten", "Aus markiertem Text wird eine Aufgabe", "Anpinnen, und ein Papierkorb für Gelöschtes"]}
+     ]},
+     {"grid": [
+      ["Kontakte", "Ein eigenes Adressbuch und eines je gemeinsamem Postfach. Es füllt sich von selbst aus deinen Mails."],
+      ["Suche", "Findet alles, egal in welchem Bereich."],
+      ["Deutsch und Englisch", "Jede Person wählt ihre Sprache. Gäste sehen die ihres Browsers."]
+     ]}
+    ]
+   },
+   {
+    "id": "sprints", "nav": "Sprints",
+    "title": "Gemeinsam planen, jeder für sich erledigen, gemeinsam abschließen",
+    "lead": "Das ist der Kern von My Workspace. Statt einer endlosen Liste gibt es einen festen Rhythmus. Zwei Wörter musst du dafür kennen, mehr nicht.",
+    "blocks": [
+     {"grid": [
+      ["Backlog", "Die gemeinsame Sammlung von allem, was irgendwann zu tun ist. Jeder kann jederzeit etwas hineinlegen."],
+      ["Sprint", "Eine oder zwei Wochen, für die ihr euch bestimmte Aufgaben fest vornehmt. Danach beginnt der nächste."]
+     ]},
+     {"rows": [
+      {"nr": 1, "h": "Gemeinsam planen", "p": "Links liegt das Backlog, daneben hat jede Person eine Spalte. Ihr setzt euch zusammen, zieht die Aufgaben zu den Personen und startet den Sprint.", "img": "myworkspace-plan.jpg",
+       "why": ["Warum gemeinsam?", "Weil dann jeder zugestimmt hat und niemand etwas zugeschoben bekommt."]},
+      {"nr": 2, "h": "Jeder für sich erledigen", "p": "Du ziehst deine Aufgaben in deinen Kalender, dorthin, wo du wirklich Zeit hast. Bleibt etwas liegen, wandert es von selbst zurück und du planst es neu ein.", "img": "myworkspace-dark.jpg",
+       "why": ["Warum in den Kalender?", "Eine Liste sagt nur, was zu tun ist. Erst Tag, Uhrzeit und Dauer zeigen, ob es überhaupt passt."]},
+      {"nr": 3, "h": "Gemeinsam abschließen", "p": "Am letzten Tag seht ihr zusammen, was geschafft ist, was schon länger wartet und wie die letzten fünf Sprints liefen. Offenes geht oben ins Backlog zurück und wird neu verteilt.", "img": "myworkspace-review.jpg",
+       "why": ["Warum fragt niemand nach Gründen?", "Eine Auswahl „Warum blieb es liegen?“ wirkt wie eine Rechtfertigung. Das gehört ins Gespräch, nicht in ein Formular."]}
+     ]},
+     {"h": "Warum es genau so ist"},
+     {"whys": [
+      ["Warum ist die Verteilung während des Sprints fest?", "Damit das Zugesagte nicht ständig von Neuem verdrängt wird und alle in Ruhe arbeiten können. Neue Aufgaben gehen immer, sie landen aber im Backlog und sind beim nächsten Mal dran."],
+      ["Warum dauern Aufgaben höchstens 4 Stunden?", "Das ist ein halber Arbeitstag. Größeres teilt ihr in eigenständige Aufgaben, so bleibt jede überschaubar und wird auch fertig."],
+      ["Warum gibt es keine Auslastung in Prozent?", "Die einen arbeiten 20 Stunden, die anderen 40. Deshalb gibt es auch keine Limits und keine Auswertung je Person. Besprechen statt messen."],
+      ["Und was ist mit meinen eigenen Sachen?", "Dafür gibt es „Zusätzliche Aufgaben“ neben dem Sprint. Sie gehören nur dir, können sich wiederholen oder privat sein, und die anderen sehen sie nicht."]
+     ]}
+    ]
+   },
+   {
+    "id": "devices", "nav": "Geräte",
+    "title": "Auf jedem Gerät, und es fühlt sich dort zu Hause an",
+    "lead": "Öffne My Workspace im Browser oder installiere ihn als App auf iPhone, iPad, Android, Mac, Windows und Linux. Einen App-Store brauchst du dafür nicht.",
+    "blocks": [
+     {"phones": ["myworkspace-phone-calendar.jpg", "myworkspace-phone-tasks.jpg", "myworkspace-phone-mail.jpg"]},
+     {"grid": [
+      ["Fürs Handy eigens gemacht", "Keine verkleinerte Seite: eine Tagesliste statt der Wochenansicht, die Leiste unten beim Daumen und ein großer Plus-Knopf."],
+      ["Mitteilungen", "Erinnerungen, Einladungen, Buchungen und auf Wunsch neue Mails, auch wenn die App geschlossen ist."],
+      ["Hell und dunkel", "Folgt der Einstellung deines Geräts."]
+     ]},
+     {"rows": [
+      {"h": "Wie ein Programm des Geräts", "p": "Als App hat My Workspace ein eigenes Fenster und ein eigenes Icon in der Farbe, die du für deinen Workspace gewählt hast.", "img": "myworkspace-app.jpg",
+       "ticks": ["Schnellzugriffe über das Icon", "Zahl der ungelesenen Mails am Icon, wo das System es erlaubt", "Auf Linux, iPhone und Android schon auf echten Geräten installiert"]}
+     ]},
+     {"note": "Ehrlich gesagt: Ohne Netz zeigt die App nur einen Hinweis. Dafür speichert sie auch keine Daten auf dem Gerät."}
+    ]
+   },
+   {
+    "id": "team", "nav": "Allein oder im Team",
+    "title": "Allein oder im Team, es ist dieselbe App",
+    "lead": "Es gibt keine getrennten Ausgaben und keinen Preisunterschied. Du fängst allein an, und wenn jemand dazukommt, wächst der Workspace mit.",
+    "blocks": [
+     {"duo": [
+      {"h": "Nur du", "p": "Du siehst nur, was du allein brauchst.", "ticks": ["Backlog links, deine Woche rechts", "Derselbe Rhythmus: vornehmen, erledigen, abschließen", "Eigene Postfächer, Kalender, Notizen und Kontakte", "Terminlinks, über die andere bei dir buchen"]},
+      {"h": "Ihr, bis zu 10 Personen", "p": "Mit der ersten Einladung wird daraus von selbst ein Team. Alles bleibt erhalten.", "ticks": ["Eine Spalte für jede Person im Sprint", "Gemeinsame Postfächer wie info@", "Gemeinsame Termine und geteilte Notizen", "Kalender der anderen einblenden und sehen, wann sie Zeit haben"]}
+     ]},
+     {"rows": [
+      {"h": "Planen geht auch für eine Person", "p": "Nimm dir für eine oder zwei Wochen etwas vor und zieh es in deinen Kalender. Am Ende siehst du, was geschafft ist.", "img": "myworkspace-solo.jpg"},
+      {"h": "Zehn Plätze, ein Link", "p": "Klick auf einen freien Platz, leg Name und Rolle fest und schick den Einladungslink, wie du magst. Mehr als zehn Personen sind nicht vorgesehen, damit alles so einfach bleibt.", "img": "myworkspace-settings.jpg"}
+     ]}
+    ]
+   },
+   {
+    "id": "security", "nav": "Sicherheit",
+    "title": "Sicherheit gehört von Anfang an dazu",
+    "lead": "In einem Workspace liegt viel Persönliches. Deshalb ist der Schutz nichts, was du erst einschalten musst.",
+    "blocks": [
+     {"rows": [
+      {"h": "Nie nur ein Passwort", "p": "Alle melden sich mit einem zweiten Faktor an: mit einer Authenticator-App oder einem Passkey. Für den Notfall gibt es Codes, die du sicher aufbewahrst.", "img": "myworkspace-signin.jpg",
+       "ticks": ["Jeder Code gilt nur einmal", "Nach fünf falschen Codes ist Pause", "„Bist du es?“ vor allem, was viel verändert: neue Passkeys, zurückgesetzte Zugänge, neue Admins, Updates und Sicherungen"]}
+     ]},
+     {"grid": [
+      ["Verschlüsselt gespeichert", "Die Passwörter deiner Postfächer und alle Sicherungen liegen verschlüsselt auf deinem Webspace."],
+      ["Mails hinter Glas", "Sie erscheinen in einem abgeschotteten Rahmen ohne Skripte. Bilder von fremden Servern lädt der Workspace erst, wenn du es erlaubst."],
+      ["Gefälschte Absender", "Bestätigt dein Mailanbieter einen Absender nicht, fehlt sein Bild, und fremde Bilder bleiben aus, auch wenn du sie sonst immer lädst."],
+      ["Privat bleibt privat", "Für andere steht dort nur „Beschäftigt“. Der Server gibt ihnen den Rest gar nicht erst heraus."],
+      ["Updates im Browser", "Nie von allein, und vorher wird alles gesichert. 30 Tage lang kommst du mit einem Klick zurück."],
+      ["Jede Nacht eine Sicherung", "Von allem im Workspace. Zurückholen und Umziehen geht im Browser."],
+      ["Zwei Sicherheitsstufen", "Du wählst bei der Installation. Bei der höchsten kommt der Webserver an Programm und Daten gar nicht erst heran."],
+      ["Niemand schaut zu", "Keine Werbung, kein Tracking, kein Konto bei einem fremden Dienst."]
+     ]},
+     {"note": "Vor der Veröffentlichung haben zwei KI-Modelle den Workspace unabhängig voneinander auf Schwachstellen geprüft. Ein Mensch von außen hat ihn noch nicht geprüft. Der Quellcode ist offen, jeder kann nachsehen."}
+    ]
+   },
+   {
+    "id": "hosting", "nav": "Webspace",
+    "title": "Gemacht für ganz normalen Webspace",
+    "lead": "My Workspace läuft dort, wo auch eine kleine Website läuft, für ein paar Euro im Monat. Kein eigener Server, keine Kommandozeile, keine fremden Dienste.",
+    "blocks": [
+     {"whys": [
+      ["Warum gerade Webspace?", "Selbst hosten soll nicht nur Leuten mit Serverwissen vorbehalten sein. Wer eine Datei hochladen kann, schafft auch das."]
+     ]},
+     {"h": "Das brauchst du"},
+     {"grid": [
+      ["Webspace mit PHP 8.4", "Bei den meisten Anbietern im Kundenmenü einstellbar."],
+      ["Eine leere Datenbank", "MariaDB ab 10.5 oder MySQL ab 8.0. Ist bei fast jedem Webspace dabei."],
+      ["Eine Domain oder Subdomain", "Mit Zertifikat, das gibt es meist kostenlos mit einem Klick."],
+      ["Einen Cronjob", "Er ruft jede Minute eine Adresse auf, damit Mails auch ankommen, wenn niemand angemeldet ist. Der Assistent zeigt dir, welche."]
+     ]},
+     {"h": {"soon": "In etwa zehn Minuten eingerichtet, sobald das Paket da ist", "released": "In etwa zehn Minuten eingerichtet"}},
+     {"steps": [
+      ["ZIP entpacken und hochladen", "In einen leeren Ordner auf deinem Webspace, per FTP oder mit dem Dateimanager deines Anbieters."],
+      ["install.php im Browser öffnen", "Ein Assistent prüft, ob dein Webspace alles kann."],
+      ["Dem Assistenten folgen", "Datenbank, dein Zugang, zweiter Faktor, Farbe. Danach geht es los."]
+     ]},
+     {"note": "Auch später bleibt alles im Browser: Updates, Sicherungen und der Umzug zu einem anderen Anbieter."}
+    ]
+   }
+  ],
+  "faq": [
+   ["Was kostet es?", "Nichts. My Workspace ist freie Software unter der GNU AGPL, für eine Person genauso wie für zehn. Du bezahlst nur deinen Webspace."],
+   [{"soon": "Wann kann ich es herunterladen?", "released": "Welche Datei brauche ich?"}, {"soon": "Die erste Version ist fast fertig. Das Paket erscheint auf GitHub.", "released": "Das ZIP über den Knopf ganz oben. Nimm auf GitHub nicht „Code → Download ZIP“, darin fehlen wichtige Teile."}],
+   ["Brauche ich einen eigenen Server?", "Nein. Gewöhnlicher Webspace mit PHP 8.4, einer Datenbank und Cronjob genügt."],
+   ["Geht es auch allein?", "Ja. Dann siehst du nur, was du allein brauchst. Lädst du später jemanden ein, wird daraus ein Team, und alles bleibt erhalten."],
+   ["Was ist ein Sprint?", "Eine oder zwei Wochen mit fest verteilten Aufgaben. Am Anfang plant ihr gemeinsam, am Ende schaut ihr gemeinsam, was geschafft ist."],
+   ["Wo liegen meine Daten?", "Auf deinem Webspace, in deiner Datenbank. Die Macher von My Workspace bekommen keine Daten."],
+   ["Was passiert mit meinen E-Mails?", "Sie bleiben bei deinem Mailanbieter. Der Workspace merkt sich nur, was er zum Anzeigen und Finden braucht."],
+   ["Verbindet sich der Workspace mit anderen Diensten?", "Nur mit deinen Mailservern und den Kalendern, die du abonnierst, und mit den Zustelldiensten von Google, Apple, Mozilla oder Microsoft, wenn du Mitteilungen einschaltest. Die Mitteilungen sind verschlüsselt. Einmal am Tag fragt er nach der Nummer der neuesten Version, das lässt sich abschalten. Bei der Installation prüft der Assistent kurz die Verbindung zu einem Mailserver, ohne etwas zu senden."],
+   ["Muss ich etwas aus einem App-Store laden?", "Nein. Du öffnest deinen Workspace im Browser und installierst ihn von dort. Auf dem iPhone geht das über „Teilen“ und „Zum Home-Bildschirm“."],
+   ["Funktioniert es ohne Internet?", "Nein. Ohne Netz zeigt die App nur einen Hinweis. Auf dem Gerät werden keine Daten gespeichert."],
+   ["Was ist, wenn ich den Anbieter wechsle?", "Du lädst eine Sicherung herunter und wählst sie auf dem neuen Webspace bei der Installation aus. Alle Zugänge gelten weiter."],
+   ["Woher bekomme ich Updates?", "Nimm sie bitte nur von dieser Seite oder von GitHub. Unvollständige oder beschädigte Dateien erkennt der Workspace an einer Prüfsumme. Wer eine Datei gebaut hat, kann er aber nicht erkennen. Spiel deshalb nichts ein, was dir jemand schickt."],
+   ["Kann ich ein Update zurücknehmen?", "Ja, 30 Tage lang mit einem Klick. Vor jedem Update wird alles gesichert, und von allein installiert sich nichts."],
+   ["Für wen ist es nicht gedacht?", "Für Teams mit mehr als zehn Personen und für alle, die Auslastung oder Leistung je Person auswerten möchten."]
+  ]
+ },
+ "en": {
+  "name": "My Workspace",
+  "title": "My Workspace: email, calendar and tasks on your own web space",
+  "lead": "Email, calendar, tasks, contacts and notes for you alone or for teams of up to 10 people. On your own web space, without anyone else’s cloud.",
+  "soon": "The first version is almost finished",
+  "small": {"soon": "The package to download will appear on GitHub. Free of charge and free software, in English and German.", "released": "For web space with PHP 8.4 and a database. Free of charge and free software, in English and German."},
+  "os": "Any, in the browser",
+  "short": ["Plan together, get things done individually, wrap up together", "In the browser or as an app on phone, tablet and PC", "Runs on ordinary web space for a few euros a month"],
+  "alt": [
+   "Calendar in the week view, with the open tasks next to it",
+   "Planning a sprint: the backlog on the left, next to it a column for each person",
+   "Calendar in the dark design, with tasks ready to be planned",
+   "Review on the last day: 5 of 8 tasks achieved, what is still waiting and the last five sprints",
+   "Shared mailbox with an email somebody has taken over",
+   "A running sprint with finished and open tasks",
+   "Shared note with a heading and a list",
+   "Settings for installing the app on all devices",
+   "Calendar on a phone as a continuous list of days",
+   "Tasks on a phone",
+   "Email on a phone",
+   "Planning for one person: the backlog on the left, your own week on the right",
+   "Settings with the ten places for the team",
+   "Settings for signing in: password, authenticator app, passkeys and backup codes"
+  ],
+  "sections": [
+   {
+    "id": "areas", "nav": "Areas",
+    "title": "Everything you need every day, in one place",
+    "lead": "Five areas that belong together: an email becomes a task, and the task gets a fixed time in the calendar. Both stay linked, and one search finds everything.",
+    "blocks": [
+     {"rows": [
+      {"h": "Email", "p": "Your own mailboxes and shared ones like info@, neatly arranged as conversations.", "img": "myworkspace-mail.jpg",
+       "ticks": ["In shared mailboxes every email shows who is handling it", "“Take over” and “Done” apply to everyone", "One click turns an email into a task or an event", "Rules sort new emails into folders by themselves"]},
+      {"h": "Calendar", "p": "Week, month and, on your phone, a continuous list of days. Your tasks are waiting right next to it.", "img": "myworkspace-calendar.jpg",
+       "ticks": ["Series, reminders, and time before and after", "Invite guests by email, they reply through a link", "Booking links that let others pick a free slot themselves", "Working from home and absence with one click, no reason needed", "Subscribed calendars, birthdays and German public holidays by state"]},
+      {"h": "Tasks", "p": "One shared collection and a column for each person. The next chapter explains the rhythm behind it.", "img": "myworkspace-tasks.jpg",
+       "ticks": ["Sprints of one or two weeks", "Extra tasks that belong only to you"]},
+      {"h": "Notes", "p": "Just for you or shared, with headings, images and tables.", "img": "myworkspace-notes.jpg",
+       "ticks": ["Edit shared notes together", "Selected text becomes a task", "Pin what matters, and a bin for what you deleted"]}
+     ]},
+     {"grid": [
+      ["Contacts", "An address book of your own and one for each shared mailbox. It fills itself from your emails."],
+      ["Search", "Finds everything, whichever area it is in."],
+      ["English and German", "Everyone picks their own language. Guests see the one of their browser."]
+     ]}
+    ]
+   },
+   {
+    "id": "sprints", "nav": "Sprints",
+    "title": "Plan together, get things done individually, wrap up together",
+    "lead": "This is the heart of My Workspace. Instead of an endless list there is a steady rhythm. You only need to know two words for it.",
+    "blocks": [
+     {"grid": [
+      ["Backlog", "The shared collection of everything that needs doing at some point. Anyone can add something at any time."],
+      ["Sprint", "One or two weeks for which you firmly agree on certain tasks. Then the next one begins."]
+     ]},
+     {"rows": [
+      {"nr": 1, "h": "Plan together", "p": "The backlog is on the left, and next to it each person has a column. You sit down together, drag the tasks to the people and start the sprint.", "img": "myworkspace-plan.jpg",
+       "why": ["Why together?", "Because then everyone has agreed, and nobody has work pushed onto them."]},
+      {"nr": 2, "h": "Get things done individually", "p": "You drag your tasks into your calendar, to where you really have time. If something is left undone, it moves back by itself and you plan it again.", "img": "myworkspace-dark.jpg",
+       "why": ["Why into the calendar?", "A list only says what needs doing. Only a day, a time and a duration show whether it fits at all."]},
+      {"nr": 3, "h": "Wrap up together", "p": "On the last day you look together at what got done, what has been waiting for a while and how the last five sprints went. Open tasks return to the top of the backlog and are handed out again.", "img": "myworkspace-review.jpg",
+       "why": ["Why does nobody ask for reasons?", "A list asking “Why was this left undone?” feels like having to justify yourself. That belongs in a conversation, not in a form."]}
+     ]},
+     {"h": "Why it is made this way"},
+     {"whys": [
+      ["Why is the plan fixed during a sprint?", "So that what you promised is not constantly pushed aside by something new, and everyone can work in peace. You can always add new tasks, but they go to the backlog and get their turn next time."],
+      ["Why do tasks take 4 hours at most?", "That is half a working day. You split anything bigger into tasks that stand on their own, so each one stays manageable and gets finished."],
+      ["Why is there no workload in percent?", "Some people work 20 hours, others 40. That is also why there are no limits and no statistics about individuals. Talk instead of measuring."],
+      ["And what about my own things?", "That is what “Extra tasks” next to the sprint are for. They belong only to you, can repeat or be private, and the others do not see them."]
+     ]}
+    ]
+   },
+   {
+    "id": "devices", "nav": "Devices",
+    "title": "On every device, and at home on each of them",
+    "lead": "Open My Workspace in the browser or install it as an app on iPhone, iPad, Android, Mac, Windows and Linux. You do not need an app store.",
+    "blocks": [
+     {"phones": ["myworkspace-phone-calendar.jpg", "myworkspace-phone-tasks.jpg", "myworkspace-phone-mail.jpg"]},
+     {"grid": [
+      ["Made for the phone", "Not a shrunken page: a list of days instead of the week view, the bar at the bottom near your thumb and a big plus button."],
+      ["Notifications", "Reminders, invitations, bookings and, if you like, new emails, even when the app is closed."],
+      ["Light and dark", "Follows the setting of your device."]
+     ]},
+     {"rows": [
+      {"h": "Like a program of the device", "p": "As an app, My Workspace has its own window and its own icon in the colour you chose for your workspace.", "img": "myworkspace-app.jpg",
+       "ticks": ["Shortcuts from the icon", "The number of unread emails on the icon, where the system allows it", "Already installed on real devices with Linux, iPhone and Android"]}
+     ]},
+     {"note": "To be honest: without a network the app only shows a note. In return it stores no data on the device."}
+    ]
+   },
+   {
+    "id": "team", "nav": "Alone or as a team",
+    "title": "Alone or as a team, it is the same app",
+    "lead": "There are no separate editions and no difference in price. You start on your own, and when someone joins, the workspace grows with you.",
+    "blocks": [
+     {"duo": [
+      {"h": "Just you", "p": "You only see what you need on your own.", "ticks": ["Backlog on the left, your week on the right", "The same rhythm: plan, get it done, wrap up", "Your own mailboxes, calendar, notes and contacts", "Booking links for others to book time with you"]},
+      {"h": "You and up to 9 others", "p": "The first invitation turns it into a team by itself. Everything is kept.", "ticks": ["A column for each person in the sprint", "Shared mailboxes like info@", "Shared events and shared notes", "Show the calendars of the others and see when they have time"]}
+     ]},
+     {"rows": [
+      {"h": "Planning works for one person too", "p": "Decide what to do in the next one or two weeks and drag it into your calendar. At the end you see what you got done.", "img": "myworkspace-solo.jpg"},
+      {"h": "Ten places, one link", "p": "Click on a free place, set name and role and send the invitation link any way you like. More than ten people are not planned, so that everything stays this simple.", "img": "myworkspace-settings.jpg"}
+     ]}
+    ]
+   },
+   {
+    "id": "security", "nav": "Security",
+    "title": "Security is part of it from the start",
+    "lead": "A workspace holds a lot that is personal. That is why protection is not something you have to switch on first.",
+    "blocks": [
+     {"rows": [
+      {"h": "Never just a password", "p": "Everyone signs in with a second factor: an authenticator app or a passkey. For emergencies there are backup codes that you keep somewhere safe.", "img": "myworkspace-signin.jpg",
+       "ticks": ["Every code works only once", "After five wrong codes there is a pause", "“Is it you?” before anything that changes a lot: new passkeys, access that is reset, new admins, updates and backups"]}
+     ]},
+     {"grid": [
+      ["Stored encrypted", "The passwords of your mailboxes and all backups are encrypted on your web space."],
+      ["Emails behind glass", "They are shown in a sealed-off frame without scripts. The workspace loads pictures from other servers only when you allow it."],
+      ["Forged senders", "If your mail provider does not confirm a sender, their picture is missing, and pictures from elsewhere stay off, even if you normally always load them."],
+      ["Private stays private", "Others only see “Busy”. The server never even gives them the rest."],
+      ["Updates in the browser", "Never by themselves, and everything is backed up first. For 30 days one click takes you back."],
+      ["A backup every night", "Of everything in the workspace. You restore and move it in the browser."],
+      ["Two security levels", "You choose during the installation. With the highest one the web server cannot get to program and data at all."],
+      ["Nobody is watching", "No ads, no tracking, no account with anyone else."]
+     ]},
+     {"note": "Before the release, two AI models independently checked the workspace for weaknesses. No person from outside has reviewed it yet. The source code is open for anyone to look at."}
+    ]
+   },
+   {
+    "id": "hosting", "nav": "Web space",
+    "title": "Made for perfectly ordinary web space",
+    "lead": "My Workspace runs where a small website runs too, for a few euros a month. No server of your own, no command line, no outside services.",
+    "blocks": [
+     {"whys": [
+      ["Why web space of all things?", "Hosting something yourself should not be reserved for people who know servers. If you can upload a file, you can do this too."]
+     ]},
+     {"h": "What you need"},
+     {"grid": [
+      ["Web space with PHP 8.4", "With most providers you can set this in the customer menu."],
+      ["An empty database", "MariaDB 10.5 or later, or MySQL 8.0 or later. Included with almost every web space."],
+      ["A domain or subdomain", "With a certificate, usually free and one click away."],
+      ["A cron job", "It calls an address every minute, so that emails arrive even when nobody is signed in. The assistant shows you which one."]
+     ]},
+     {"h": {"soon": "Set up in about ten minutes, once the package is there", "released": "Set up in about ten minutes"}},
+     {"steps": [
+      ["Unzip and upload", "Into an empty folder on your web space, via FTP or with your provider’s file manager."],
+      ["Open install.php in the browser", "An assistant checks whether your web space can do everything."],
+      ["Follow the assistant", "Database, your access, second factor, colour. Then you are ready to go."]
+     ]},
+     {"note": "Later on, everything stays in the browser too: updates, backups and moving to another provider."}
+    ]
+   }
+  ],
+  "faq": [
+   ["What does it cost?", "Nothing. My Workspace is free software under the GNU AGPL, for one person just as for ten. You only pay for your web space."],
+   [{"soon": "When can I download it?", "released": "Which file do I need?"}, {"soon": "The first version is almost finished. The package will appear on GitHub.", "released": "The ZIP from the button at the top. On GitHub, do not use “Code → Download ZIP”, important parts are missing there."}],
+   ["Do I need a server of my own?", "No. Ordinary web space with PHP 8.4, a database and a cron job is enough."],
+   ["Does it work for one person?", "Yes. Then you only see what you need on your own. If you invite someone later, it becomes a team, and everything is kept."],
+   ["What is a sprint?", "One or two weeks with a fixed set of tasks for each person. You plan together at the start, and look together at what got done at the end."],
+   ["Where is my data?", "On your web space, in your database. The makers of My Workspace receive no data."],
+   ["What happens to my emails?", "They stay with your mail provider. The workspace only remembers what it needs to show and find them."],
+   ["Does the workspace connect to other services?", "Only to your mail servers and the calendars you subscribe to, and to the delivery services of Google, Apple, Mozilla or Microsoft if you switch on notifications. Notifications are encrypted. Once a day it asks for the number of the newest version, which you can switch off. During the installation the assistant briefly checks the connection to a mail server without sending anything."],
+   ["Do I have to get anything from an app store?", "No. You open your workspace in the browser and install it from there. On an iPhone you use “Share” and “Add to Home Screen”."],
+   ["Does it work without the internet?", "No. Without a network the app only shows a note. No data is stored on the device."],
+   ["What if I change my provider?", "You download a backup and choose it during the installation on the new web space. All logins stay valid."],
+   ["Where do I get updates?", "Please only take them from this page or from GitHub. The workspace recognises incomplete or damaged files by a checksum. It cannot tell who made a file, though. So do not install anything that somebody sends you."],
+   ["Can I undo an update?", "Yes, for 30 days with one click. Everything is backed up before each update, and nothing installs itself."],
+   ["Who is it not made for?", "Teams of more than ten people, and anyone who wants to measure the workload or performance of individuals."]
+  ]
+ }
+}
