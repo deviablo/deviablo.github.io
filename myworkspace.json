@@ -49,7 +49,7 @@
       {"h": "E-Mail", "p": "Deine eigenen Postfächer und gemeinsame wie info@, übersichtlich als Unterhaltungen.", "img": "myworkspace-mail.jpg",
        "ticks": ["Bei gemeinsamen Postfächern steht an jeder Mail, wer dran ist", "„Übernehmen“ und „Erledigt“ gelten für alle", "Mit einem Klick wird aus einer Mail eine Aufgabe oder ein Termin", "Regeln sortieren neue Mails von selbst in Ordner"]},
       {"h": "Kalender", "p": "Woche, Monat und am Handy eine fortlaufende Tagesliste. Deine Aufgaben warten gleich daneben.", "img": "myworkspace-calendar.jpg",
-       "ticks": ["Serien, Erinnerungen und Zeit davor und danach", "Gäste per E-Mail einladen, sie antworten über einen Link", "Terminlinks, über die sich andere selbst einen freien Termin buchen", "Homeoffice und Abwesenheit mit einem Klick, ohne Grund", "Abonnierte Kalender, Geburtstage und deutsche Feiertage je Bundesland"]},
+       "ticks": ["Serien, Erinnerungen und Zeit davor und danach", "Gäste per E-Mail einladen, sie antworten über einen Link", "Terminlinks, über die sich andere selbst einen freien Termin buchen", "Homeoffice und Abwesenheit ohne Angabe von Gründen, Abwesenheit auch mit Beginn und Ende", "„Deine Woche“ zeigt, wie sich deine Zeit auf Termine und Aufgaben verteilt, und nur du siehst das", "Abonnierte Kalender, Geburtstage und deutsche Feiertage je Bundesland"]},
       {"h": "Aufgaben", "p": "Eine gemeinsame Sammlung und für jede Person eine Spalte. Wie der Rhythmus dahinter funktioniert, steht im nächsten Kapitel.", "img": "myworkspace-tasks.jpg",
        "ticks": ["Sprints über eine oder zwei Wochen", "Zusätzliche Aufgaben, die nur dir gehören"]},
       {"h": "Notizen", "p": "Nur für dich oder geteilt, mit Überschriften, Bildern und Tabellen.", "img": "myworkspace-notes.jpg",
@@ -83,7 +83,7 @@
      {"whys": [
       ["Warum ist die Verteilung während des Sprints fest?", "Damit das Zugesagte nicht ständig von Neuem verdrängt wird und alle in Ruhe arbeiten können. Neue Aufgaben gehen immer, sie landen aber im Backlog und sind beim nächsten Mal dran."],
       ["Warum dauern Aufgaben höchstens 4 Stunden?", "Das ist ein halber Arbeitstag. Größeres teilt ihr in eigenständige Aufgaben, so bleibt jede überschaubar und wird auch fertig."],
-      ["Warum gibt es keine Auslastung in Prozent?", "Die einen arbeiten 20 Stunden, die anderen 40. Deshalb gibt es auch keine Limits und keine Auswertung je Person. Besprechen statt messen."],
+      ["Warum gibt es keine Auswertung je Person?", "Die einen arbeiten 20 Stunden, die anderen 40. Deshalb gibt es im Team weder Auslastung in Prozent noch Limits. Wie sich deine Zeit verteilt, zeigt „Deine Woche“ nur dir selbst. Besprechen statt messen."],
       ["Und was ist mit meinen eigenen Sachen?", "Dafür gibt es „Zusätzliche Aufgaben“ neben dem Sprint. Sie gehören nur dir, können sich wiederholen oder privat sein, und die anderen sehen sie nicht."]
      ]}
     ]
@@ -219,7 +219,7 @@
       {"h": "Email", "p": "Your own mailboxes and shared ones like info@, neatly arranged as conversations.", "img": "myworkspace-mail.jpg",
        "ticks": ["In shared mailboxes every email shows who is handling it", "“Take over” and “Done” apply to everyone", "One click turns an email into a task or an event", "Rules sort new emails into folders by themselves"]},
       {"h": "Calendar", "p": "Week, month and, on your phone, a continuous list of days. Your tasks are waiting right next to it.", "img": "myworkspace-calendar.jpg",
-       "ticks": ["Series, reminders, and time before and after", "Invite guests by email, they reply through a link", "Booking links that let others pick a free slot themselves", "Working from home and absence with one click, no reason needed", "Subscribed calendars, birthdays and German public holidays by state"]},
+       "ticks": ["Series, reminders, and time before and after", "Invite guests by email, they reply through a link", "Booking links that let others pick a free slot themselves", "Working from home and absence without giving a reason, absence also with a start and an end", "“Your week” shows how your time is split between events and tasks, and only you can see it", "Subscribed calendars, birthdays and German public holidays by state"]},
       {"h": "Tasks", "p": "One shared collection and a column for each person. The next chapter explains the rhythm behind it.", "img": "myworkspace-tasks.jpg",
        "ticks": ["Sprints of one or two weeks", "Extra tasks that belong only to you"]},
       {"h": "Notes", "p": "Just for you or shared, with headings, images and tables.", "img": "myworkspace-notes.jpg",
@@ -253,7 +253,7 @@
      {"whys": [
       ["Why is the plan fixed during a sprint?", "So that what you promised is not constantly pushed aside by something new, and everyone can work in peace. You can always add new tasks, but they go to the backlog and get their turn next time."],
       ["Why do tasks take 4 hours at most?", "That is half a working day. You split anything bigger into tasks that stand on their own, so each one stays manageable and gets finished."],
-      ["Why is there no workload in percent?", "Some people work 20 hours, others 40. That is also why there are no limits and no statistics about individuals. Talk instead of measuring."],
+      ["Why are there no statistics about individuals?", "Some people work 20 hours, others 40. That is why a team sees neither workload in percent nor limits. “Your week” shows how your time is split, but only to you. Talk instead of measuring."],
       ["And what about my own things?", "That is what “Extra tasks” next to the sprint are for. They belong only to you, can repeat or be private, and the others do not see them."]
      ]}
     ]
