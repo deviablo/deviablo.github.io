@@ -80,11 +80,12 @@
   "package": "my-ftp",
   "public": true,
   "released": true,
-  "version": "1.1.3",
+  "version": "1.2.0",
   "category": "UtilitiesApplication",
   "images": [
    ["myftp-server.png", 1024, 720],
    ["myftp-overview.png", 1024, 720],
+   ["myftp-compare.png", 1024, 720],
    ["myftp-upload.png", 1024, 720],
    ["myftp-replace.png", 1024, 720]
   ],
@@ -92,10 +93,11 @@
    "name": "My FTP",
    "title": "My FTP: simple SFTP, FTPS and FTP client for Linux",
    "lead": "Your PC on the left, the server on the right. A simple client for SFTP, FTPS and FTP.",
-   "alt": ["My FTP with the PC on the left and the server on the right", "Saved servers in My FTP", "Files being uploaded, with progress and speed", "Question whether to replace a file that already exists"],
+   "alt": ["My FTP with the PC on the left and the server on the right", "Saved servers in My FTP", "Comparison of two folders, with new and changed files", "Files being uploaded, with progress and speed", "Question whether to replace a file that already exists"],
    "short": ["Drag files from side to side", "Edit server files in your own editor", "Resumes interrupted transfers"],
    "features": [
-    ["Two halves", "Drag files from one side to the other, or in from your file manager."],
+    ["Two halves", "Drag files from one side to the other, or in from your file manager. Several at once, too."],
+    ["Compares folders", "Shows what is new or has changed, and transfers only that. Nothing is ever deleted."],
     ["Edits on the server", "Opens a file in your own editor and uploads it whenever you save."],
     ["Encrypted first", "Tries SFTP, then FTPS. Unencrypted FTP is only used when you choose it."],
     ["Fast with many files", "Transfers up to four files at the same time, or fewer if the server allows no more."],
@@ -107,6 +109,7 @@
    "note": "Made for GNOME. It follows the colours of other desktops as long as they are readable.",
    "gallery": [
     ["All your servers at a glance", "One click connects you. Servers without encryption are clearly marked."],
+    ["Only what has changed", "Compare the two open folders before you transfer. What is newer on the other side stays, unless you tick it."],
     ["Always know how far it is", "Progress, speed and the time left are at the bottom, and you can carry on in the meantime."],
     ["Nothing is overwritten by accident", "If a file is already there, the app shows both versions and lets you decide."]
    ],
@@ -116,6 +119,8 @@
     ["Can I sign in with an SSH key?", "Yes, you can choose a key file for a server instead of a password."],
     ["What happens if the connection breaks?", "The app reconnects and continues where it was. The old file on the server is replaced only when the new one is complete, unless the server does not allow that."],
     ["What about hundreds of small files?", "Over SFTP, a server that also runs commands can take them as one archive and unpack it by itself. The app finds out whether that works and asks first. Otherwise it uploads them one by one, up to four at the same time."],
+    ["Can I select several files at once?", "Yes. Hold Ctrl or Shift while you click, or select everything with the box below the list. The menu of the right mouse button then works for all of them. If you delete a lot, you can go on working meanwhile."],
+    ["Can I move files into another folder?", "Yes. Drag them into a folder on the same side or onto the path above the list. You can undo it right afterwards."],
     ["Can I edit a file directly on the server?", "Yes. It opens in your own editor, and every time you save, the app uploads it."],
     ["Does the app send data to anyone else?", "No. It connects only to the servers you enter, and to GitHub when you choose “Check for updates” under “About My FTP”: then it asks for the number of the newest version. It does not download or install anything. There is no account, no advertising and no usage statistics."]
    ]
@@ -124,10 +129,11 @@
    "name": "My FTP",
    "title": "My FTP: einfacher SFTP-, FTPS- und FTP-Client für Linux",
    "lead": "Links dein PC, rechts der Server. Ein einfacher Client für SFTP, FTPS und FTP.",
-   "alt": ["My FTP mit dem PC links und dem Server rechts", "Gespeicherte Server in My FTP", "Dateien werden hochgeladen, mit Fortschritt und Tempo", "Frage, ob eine vorhandene Datei ersetzt werden soll"],
+   "alt": ["My FTP mit dem PC links und dem Server rechts", "Gespeicherte Server in My FTP", "Abgleich zweier Ordner mit neuen und geänderten Dateien", "Dateien werden hochgeladen, mit Fortschritt und Tempo", "Frage, ob eine vorhandene Datei ersetzt werden soll"],
    "short": ["Dateien einfach hinüberziehen", "Serverdateien im eigenen Editor bearbeiten", "Setzt unterbrochene Übertragungen fort"],
    "features": [
-    ["Zwei Hälften", "Zieh Dateien von einer Seite auf die andere oder aus dem Dateimanager herein."],
+    ["Zwei Hälften", "Zieh Dateien von einer Seite auf die andere oder aus dem Dateimanager herein, auch mehrere auf einmal."],
+    ["Gleicht Ordner ab", "Zeigt, was neu ist oder sich geändert hat, und überträgt nur das. Gelöscht wird dabei nie etwas."],
     ["Auf dem Server bearbeiten", "Öffnet eine Datei in deinem eigenen Editor und lädt sie bei jedem Speichern hoch."],
     ["Verschlüsselt zuerst", "Versucht SFTP, dann FTPS. Unverschlüsseltes FTP gibt es nur, wenn du es auswählst."],
     ["Schnell bei vielen Dateien", "Überträgt bis zu vier Dateien gleichzeitig, oder weniger, wenn der Server nicht mehr erlaubt."],
@@ -139,6 +145,7 @@
    "note": "Gemacht für GNOME. Auf anderen Desktops übernimmt die App deren Farben, solange sie lesbar sind.",
    "gallery": [
     ["Alle Server im Blick", "Ein Klick verbindet dich. Server ohne Verschlüsselung sind deutlich markiert."],
+    ["Nur, was sich geändert hat", "Gleiche die beiden offenen Ordner vor dem Übertragen ab. Was auf der anderen Seite neuer ist, bleibt, solange du es nicht ankreuzt."],
     ["Immer sehen, wie weit es ist", "Fortschritt, Tempo und Restzeit stehen unten, und du kannst währenddessen weiterarbeiten."],
     ["Nichts wird aus Versehen überschrieben", "Gibt es eine Datei schon, zeigt die App beide Fassungen und lässt dich entscheiden."]
    ],
@@ -148,6 +155,8 @@
     ["Kann ich mich mit einem SSH-Schlüssel anmelden?", "Ja, du kannst für einen Server eine Schlüsseldatei statt eines Passworts auswählen."],
     ["Was passiert, wenn die Verbindung abbricht?", "Die App verbindet sich neu und macht dort weiter, wo sie war. Die alte Datei auf dem Server wird erst ersetzt, wenn die neue vollständig ist, außer der Server erlaubt das nicht."],
     ["Was ist mit Hunderten kleinen Dateien?", "Über SFTP kann ein Server, der auch Befehle ausführt, sie als ein Archiv annehmen und selbst entpacken. Die App findet heraus, ob das geht, und fragt vorher. Sonst lädt sie die Dateien einzeln hoch, bis zu vier gleichzeitig."],
+    ["Kann ich mehrere Dateien auf einmal auswählen?", "Ja. Halte beim Klicken Strg oder Umschalt gedrückt, oder wähle alles mit dem Kästchen unter der Liste aus. Das Menü der rechten Maustaste gilt dann für alle. Löschst du viel, kannst du währenddessen weiterarbeiten."],
+    ["Kann ich Dateien in einen anderen Ordner verschieben?", "Ja. Zieh sie in einen Ordner auf derselben Seite oder auf den Pfad über der Liste. Direkt danach kannst du es rückgängig machen."],
     ["Kann ich eine Datei direkt auf dem Server bearbeiten?", "Ja. Sie öffnet sich in deinem eigenen Editor, und bei jedem Speichern lädt die App sie hoch."],
     ["Schickt die App Daten an andere?", "Nein. Sie verbindet sich nur mit den Servern, die du einträgst, und mit GitHub, wenn du unter „Über My FTP“ auf „Auf Updates prüfen“ klickst: Dann fragt sie nach der Nummer der neuesten Version. Sie lädt und installiert nichts. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik."]
    ]
