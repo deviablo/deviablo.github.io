@@ -167,7 +167,7 @@
   "package": "menuropeball", "menu": "Ropeball",
   "public": true,
   "released": true,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "category": "EntertainmentApplication",
   "images": [
    ["menuropeball-toys.png", 1800, 900],
@@ -183,7 +183,7 @@
    "features": [
     ["Nine toys", "From table tennis ball to car tyre, each with its own size and physics."],
     ["Drag and throw", "Hold the ball with the left mouse button and let go to throw it."],
-    ["Hit the buzzers", "Two red buzzers sit on the edges of the screen. Hit one with the ball, and confetti rains down."],
+    ["Hit the buzzers", "Two red buzzers sit at the top, left or right edge of the screen. Hit one with the ball, and confetti rains down."],
     ["Cut the rope", "A right click on the ball, and it drops and rolls out of the screen."],
     ["Your kind of rope", "Bounce, length, stiffness and colour are up to you."],
     ["Stays out of the way", "Clicks next to the ball go to the windows below."],
@@ -191,7 +191,7 @@
    ],
    "note": "Runs on COSMIC, GNOME, KDE Plasma, Sway and Hyprland, and on X11 desktops with transparent windows, for example Cinnamon and Xfce. It has been tried on COSMIC and with the window manager of GNOME 50.",
    "gallery": [
-    ["Aim, let go, confetti", "Pull the ball back, aim and let go. Every hit moves the buzzer to another place, and hits in a row are counted. If you cut the rope in flight and still hit, the confetti is golden."],
+    ["Aim, let go, confetti", "Pull the ball back, aim and let go. A buzzer flings the ball away, and if the same shot hits the second one too, there is three times as much confetti. Hits in a row are counted. If you cut the rope in flight and still hit, the confetti is golden."],
     ["Set it up the way you like it", "Choose one of the nine toys, with or without buzzers, and how bouncy the ball and how long, stiff and colourful the rope should be. Everything takes effect at once."]
    ],
    "list": [
@@ -224,7 +224,7 @@
    "features": [
     ["Neun Gegenstände", "Vom Tischtennisball bis zum Autoreifen, jeder mit eigener Größe und Physik."],
     ["Ziehen und werfen", "Mit der linken Maustaste festhalten und zum Werfen loslassen."],
-    ["Triff die Buzzer", "Zwei rote Buzzer sitzen an den Rändern des Bildschirms. Triffst du einen mit dem Ball, regnet es Konfetti."],
+    ["Triff die Buzzer", "Zwei rote Buzzer sitzen oben, links oder rechts am Bildschirmrand. Triffst du einen mit dem Ball, regnet es Konfetti."],
     ["Seil durchschneiden", "Ein Rechtsklick auf den Ball, und er fällt und rollt aus dem Bildschirm."],
     ["Dein Seil", "Sprungkraft, Länge, Steifheit und Farbe bestimmst du."],
     ["Stört nicht", "Klicks neben den Ball gehen an die Fenster darunter."],
@@ -232,7 +232,7 @@
    ],
    "note": "Läuft unter COSMIC, GNOME, KDE Plasma, Sway und Hyprland sowie auf X11-Desktops mit durchsichtigen Fenstern, zum Beispiel Cinnamon und Xfce. Ausprobiert ist es unter COSMIC und mit dem Fenstermanager von GNOME 50.",
    "gallery": [
-    ["Zielen, loslassen, Konfetti", "Zieh den Ball zurück, ziele und lass los. Nach jedem Treffer wandert der Buzzer an eine andere Stelle, und Treffer in Folge werden gezählt. Schneidest du im Flug das Seil durch und triffst trotzdem, ist das Konfetti golden."],
+    ["Zielen, loslassen, Konfetti", "Zieh den Ball zurück, ziele und lass los. Ein Buzzer schleudert den Ball weiter, und trifft derselbe Schuss auch den zweiten, gibt es dreimal so viel Konfetti. Treffer in Folge werden gezählt. Schneidest du im Flug das Seil durch und triffst trotzdem, ist das Konfetti golden."],
     ["Stell es dir ein, wie du magst", "Wähle einen der neun Gegenstände, mit oder ohne Buzzer, dazu Sprungkraft sowie Länge, Steifheit und Farbe des Seils. Alles wirkt sofort."]
    ],
    "list": [
