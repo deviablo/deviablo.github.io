@@ -134,7 +134,7 @@ def detail(p, lang):
         install = f'<p>{t["step"]}</p><br>' + "".join(f"<h3>{a}</h3><pre><code>{b}</code></pre>" for a, b in rows)
         if "menu" in p:
             install += f'<p>{t["menu"].format(e(p["menu"]))}</p>'
-    parts = [f'<h2>{t["does"]}</h2><div class="grid{" four" if len(d["features"]) == 7 else ""}">' + "".join(f"<div><h3>{e(a)}</h3><p>{e(b)}</p></div>" for a, b in d["features"]) + "</div>"]
+    parts = [f'<h2>{t["does"]}</h2><div class="grid{" four" if len(d["features"]) in (7, 8) else ""}">' + "".join(f"<div><h3>{e(a)}</h3><p>{e(b)}</p></div>" for a, b in d["features"]) + "</div>"]
     rows = "".join(f'<div class="split{" flip" if i % 2 else ""}"><div><h3 class="big">{e(a)}</h3><p class="lead">{e(b)}</p></div>{image(p, lang, i + 1)}</div>'
                    for i, (a, b) in enumerate(d["gallery"]))
     parts.append(f'<h2>{t["look"]}</h2><div class="rows">{rows}</div>')

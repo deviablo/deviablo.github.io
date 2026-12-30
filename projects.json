@@ -4,7 +4,7 @@
   "package": "my-backup",
   "public": true,
   "released": true,
-  "version": "1.0.2",
+  "version": "1.0.4",
   "category": "UtilitiesApplication",
   "images": [
    ["mybackup-overview.png", 980, 680],
@@ -40,7 +40,7 @@
     ["How long are deleted files kept?", "30 days. The same goes for earlier versions of changed files. If the drive runs short of space, the oldest may go sooner."],
     ["What is not backed up?", "Linux itself and the programs, symbolic links, empty folders, and the settings and caches of programs. You can add such folders by hand."],
     ["Is the backup encrypted?", "No. Whoever has the drive can read the files, so keep it in a safe place."],
-    ["Does the app collect data?", "No. There is no account, no advertising and no usage statistics. The app only goes online when you choose “Update” in the menu: then it asks GitHub for the number of the newest version. It does not download or install anything. In your home network it only looks for network drives while you choose a drive."]
+    ["Does the app collect data?", "No. There is no account, no advertising and no usage statistics. The app only goes online when you choose “Check for updates” under “About My Backup”: then it asks GitHub for the number of the newest version. It does not download or install anything. In your home network it only looks for network drives while you choose a drive."]
    ]
   },
   "de": {
@@ -71,7 +71,7 @@
     ["Wie lange bleiben gelöschte Dateien erhalten?", "30 Tage. Das gilt auch für frühere Fassungen geänderter Dateien. Wird der Platz knapp, können die ältesten früher verschwinden."],
     ["Was wird nicht gesichert?", "Linux selbst und die Programme, Verknüpfungen, leere Ordner sowie Einstellungen und Zwischenspeicher von Programmen. Solche Ordner kannst du von Hand hinzufügen."],
     ["Ist das Backup verschlüsselt?", "Nein. Wer das Laufwerk hat, kann die Dateien lesen. Bewahre es also sicher auf."],
-    ["Sammelt die App Daten?", "Nein. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik. Die App geht nur ins Internet, wenn du im Menü „Update“ wählst: Dann fragt sie GitHub nach der Nummer der neuesten Version. Sie lädt und installiert nichts. In deinem Heimnetz sucht sie nur nach Netzlaufwerken, während du ein Laufwerk auswählst."]
+    ["Sammelt die App Daten?", "Nein. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik. Die App geht nur ins Internet, wenn du unter „Über My Backup“ auf „Auf Updates prüfen“ klickst: Dann fragt sie GitHub nach der Nummer der neuesten Version. Sie lädt und installiert nichts. In deinem Heimnetz sucht sie nur nach Netzlaufwerken, während du ein Laufwerk auswählst."]
    ]
   }
  },
@@ -80,7 +80,7 @@
   "package": "my-ftp",
   "public": true,
   "released": true,
-  "version": "1.0.0",
+  "version": "1.1.2",
   "category": "UtilitiesApplication",
   "images": [
    ["myftp-server.png", 1024, 720],
@@ -98,6 +98,7 @@
     ["Two halves", "Drag files from one side to the other, or in from your file manager."],
     ["Edits on the server", "Opens a file in your own editor and uploads it whenever you save."],
     ["Encrypted first", "Tries SFTP, then FTPS. Unencrypted FTP is only used when you choose it."],
+    ["Fast with many files", "Transfers up to four files at the same time, or fewer if the server allows no more."],
     ["Goes on after an interruption", "It reconnects and continues where it was."],
     ["Asks before it trusts", "A new SFTP server shows its fingerprint. If it changes later, the connection is refused."],
     ["Passwords in the keyring", "They are kept by your desktop, never in a file."],
@@ -114,8 +115,9 @@
     ["Where are my passwords stored?", "In the keyring of your desktop, never in a file. Without a keyring the app does not store them and asks every time."],
     ["Can I sign in with an SSH key?", "Yes, you can choose a key file for a server instead of a password."],
     ["What happens if the connection breaks?", "The app reconnects and continues where it was. The old file on the server is replaced only when the new one is complete, unless the server does not allow that."],
+    ["What about hundreds of small files?", "Over SFTP, a server that also runs commands can take them as one archive and unpack it by itself. The app finds out whether that works and asks first. Otherwise it uploads them one by one, up to four at the same time."],
     ["Can I edit a file directly on the server?", "Yes. It opens in your own editor, and every time you save, the app uploads it."],
-    ["Does the app send data to anyone else?", "No. It connects only to the servers you enter. There is no account, no advertising and no usage statistics."]
+    ["Does the app send data to anyone else?", "No. It connects only to the servers you enter, and to GitHub when you choose “Check for updates” under “About My FTP”: then it asks for the number of the newest version. It does not download or install anything. There is no account, no advertising and no usage statistics."]
    ]
   },
   "de": {
@@ -128,6 +130,7 @@
     ["Zwei Hälften", "Zieh Dateien von einer Seite auf die andere oder aus dem Dateimanager herein."],
     ["Auf dem Server bearbeiten", "Öffnet eine Datei in deinem eigenen Editor und lädt sie bei jedem Speichern hoch."],
     ["Verschlüsselt zuerst", "Versucht SFTP, dann FTPS. Unverschlüsseltes FTP gibt es nur, wenn du es auswählst."],
+    ["Schnell bei vielen Dateien", "Überträgt bis zu vier Dateien gleichzeitig, oder weniger, wenn der Server nicht mehr erlaubt."],
     ["Macht nach einer Unterbrechung weiter", "Verbindet sich neu und setzt dort fort, wo er war."],
     ["Fragt, bevor er vertraut", "Ein neuer SFTP-Server zeigt seinen Fingerabdruck. Ändert der sich später, wird die Verbindung abgelehnt."],
     ["Passwörter im Schlüsselbund", "Dein Desktop bewahrt sie auf, nie eine Datei."],
@@ -144,8 +147,9 @@
     ["Wo werden meine Passwörter gespeichert?", "Im Schlüsselbund deines Desktops, nie in einer Datei. Ohne Schlüsselbund speichert die App sie nicht und fragt jedes Mal."],
     ["Kann ich mich mit einem SSH-Schlüssel anmelden?", "Ja, du kannst für einen Server eine Schlüsseldatei statt eines Passworts auswählen."],
     ["Was passiert, wenn die Verbindung abbricht?", "Die App verbindet sich neu und macht dort weiter, wo sie war. Die alte Datei auf dem Server wird erst ersetzt, wenn die neue vollständig ist, außer der Server erlaubt das nicht."],
+    ["Was ist mit Hunderten kleinen Dateien?", "Über SFTP kann ein Server, der auch Befehle ausführt, sie als ein Archiv annehmen und selbst entpacken. Die App findet heraus, ob das geht, und fragt vorher. Sonst lädt sie die Dateien einzeln hoch, bis zu vier gleichzeitig."],
     ["Kann ich eine Datei direkt auf dem Server bearbeiten?", "Ja. Sie öffnet sich in deinem eigenen Editor, und bei jedem Speichern lädt die App sie hoch."],
-    ["Schickt die App Daten an andere?", "Nein. Sie verbindet sich nur mit den Servern, die du einträgst. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik."]
+    ["Schickt die App Daten an andere?", "Nein. Sie verbindet sich nur mit den Servern, die du einträgst, und mit GitHub, wenn du unter „Über My FTP“ auf „Auf Updates prüfen“ klickst: Dann fragt sie nach der Nummer der neuesten Version. Sie lädt und installiert nichts. Es gibt kein Konto, keine Werbung und keine Nutzungsstatistik."]
    ]
   }
  },
@@ -154,29 +158,32 @@
   "package": "menuropeball", "menu": "Ropeball",
   "public": true,
   "released": true,
-  "version": "1.1.2",
+  "version": "1.2.0",
   "category": "EntertainmentApplication",
   "images": [
    ["menuropeball-toys.png", 1800, 900],
-   ["menuropeball-settings.png", 976, 1636]
+   ["menuropeball-game.png", 1800, 960],
+   ["menuropeball-settings.png", 976, 1742]
   ],
   "en": {
    "name": "MenuRopeBall",
    "title": "MenuRopeBall: a ball on a rope for your Linux desktop",
    "lead": "A ball on a rope that hangs over your Linux desktop. Drag it, swing it, throw it, cut it off.",
-   "alt": ["The nine toys on their ropes, from table tennis ball to car tyre", "Settings of MenuRopeBall"],
-   "short": ["Nine toys, each with its own physics", "A right click cuts the rope", "For GNOME, COSMIC, KDE Plasma and more"],
+   "alt": ["The nine toys on their ropes, from table tennis ball to car tyre", "A basketball has hit a buzzer, confetti rains down", "Settings of MenuRopeBall"],
+   "short": ["Nine toys, each with its own physics", "Hit the buzzers and confetti rains down", "For GNOME, COSMIC, KDE Plasma and more"],
    "features": [
     ["Nine toys", "From table tennis ball to car tyre, each with its own size and physics."],
     ["Drag and throw", "Hold the ball with the left mouse button and let go to throw it."],
+    ["Hit the buzzers", "Two red buzzers sit on the edges of the screen. Hit one with the ball, and confetti rains down."],
     ["Cut the rope", "A right click on the ball, and it drops and rolls out of the screen."],
     ["Your kind of rope", "Bounce, length, stiffness and colour are up to you."],
     ["Stays out of the way", "Clicks next to the ball go to the windows below."],
-    ["Collects nothing", "The app only goes online when you choose “Update” in the menu."]
+    ["Collects nothing", "The app only goes online when you choose “Check for updates” in the menu."]
    ],
    "note": "Runs on COSMIC, GNOME, KDE Plasma, Sway and Hyprland, and on X11 desktops with transparent windows, for example Cinnamon and Xfce. It has been tried on COSMIC and with the window manager of GNOME 50.",
    "gallery": [
-    ["Set it up the way you like it", "Choose one of the nine toys, and how bouncy the ball and how long, stiff and colourful the rope should be. Everything takes effect at once."]
+    ["Aim, let go, confetti", "Pull the ball back, aim and let go. Every hit moves the buzzer to another place, and hits in a row are counted. If you cut the rope in flight and still hit, the confetti is golden."],
+    ["Set it up the way you like it", "Choose one of the nine toys, with or without buzzers, and how bouncy the ball and how long, stiff and colourful the rope should be. Everything takes effect at once."]
    ],
    "list": [
     ["Table tennis ball", "hardly weighs anything, jumps well, the air stops it soon"],
@@ -193,28 +200,31 @@
     ["Does it run on Ubuntu and Fedora with GNOME?", "Yes, since version 1.1. The icon in the panel needs the extension AppIndicator Support there. Ubuntu has it built in, Fedora does not."],
     ["The ball is gone. How do I get it back?", "Click the icon in the panel, and the ball is back. If you see no icon, simply start Ropeball again."],
     ["Does the ball get in the way while I work?", "Clicks next to the ball go to the windows below. A click on the icon in the panel hides it at any time, another click shows it again."],
+    ["Can I switch the buzzers off?", "Yes, in the settings. Then the ball hangs farther to the right instead of in the middle of the screen."],
     ["Is the ball visible during films?", "On GNOME and X11 desktops it also stays above full-screen windows. Hide it or quit it for a film."],
     ["Does it work with several screens or a touchscreen?", "The ball stays on one screen. Touchscreens are not supported."],
-    ["Does the app collect data?", "No. It only goes online when you choose “Update” in the menu of the icon: then it asks GitHub for the number of the newest version. It does not download or install anything."]
+    ["Does the app collect data?", "No. It only goes online when you choose “Check for updates” in the menu of the icon: then it asks GitHub for the number of the newest version. It does not download or install anything."]
    ]
   },
   "de": {
    "name": "MenuRopeBall",
    "title": "MenuRopeBall: ein Ball am Seil für deinen Linux-Desktop",
    "lead": "Ein Ball am Seil, der über deinem Linux-Desktop hängt. Zieh ihn, schwing ihn, wirf ihn, schneide ihn ab.",
-   "alt": ["Die neun Gegenstände an ihren Seilen, vom Tischtennisball bis zum Autoreifen", "Einstellungen von MenuRopeBall"],
-   "short": ["Neun Gegenstände mit eigener Physik", "Ein Rechtsklick schneidet das Seil durch", "Für GNOME, COSMIC, KDE Plasma und mehr"],
+   "alt": ["Die neun Gegenstände an ihren Seilen, vom Tischtennisball bis zum Autoreifen", "Ein Basketball hat einen Buzzer getroffen, es regnet Konfetti", "Einstellungen von MenuRopeBall"],
+   "short": ["Neun Gegenstände mit eigener Physik", "Triff die Buzzer, dann regnet es Konfetti", "Für GNOME, COSMIC, KDE Plasma und mehr"],
    "features": [
     ["Neun Gegenstände", "Vom Tischtennisball bis zum Autoreifen, jeder mit eigener Größe und Physik."],
     ["Ziehen und werfen", "Mit der linken Maustaste festhalten und zum Werfen loslassen."],
+    ["Triff die Buzzer", "Zwei rote Buzzer sitzen an den Rändern des Bildschirms. Triffst du einen mit dem Ball, regnet es Konfetti."],
     ["Seil durchschneiden", "Ein Rechtsklick auf den Ball, und er fällt und rollt aus dem Bildschirm."],
     ["Dein Seil", "Sprungkraft, Länge, Steifheit und Farbe bestimmst du."],
     ["Stört nicht", "Klicks neben den Ball gehen an die Fenster darunter."],
-    ["Sammelt nichts", "Die App geht nur ins Internet, wenn du im Menü „Update“ wählst."]
+    ["Sammelt nichts", "Die App geht nur ins Internet, wenn du im Menü „Auf Updates prüfen“ wählst."]
    ],
    "note": "Läuft unter COSMIC, GNOME, KDE Plasma, Sway und Hyprland sowie auf X11-Desktops mit durchsichtigen Fenstern, zum Beispiel Cinnamon und Xfce. Ausprobiert ist es unter COSMIC und mit dem Fenstermanager von GNOME 50.",
    "gallery": [
-    ["Stell es dir ein, wie du magst", "Wähle einen der neun Gegenstände, dazu Sprungkraft sowie Länge, Steifheit und Farbe des Seils. Alles wirkt sofort."]
+    ["Zielen, loslassen, Konfetti", "Zieh den Ball zurück, ziele und lass los. Nach jedem Treffer wandert der Buzzer an eine andere Stelle, und Treffer in Folge werden gezählt. Schneidest du im Flug das Seil durch und triffst trotzdem, ist das Konfetti golden."],
+    ["Stell es dir ein, wie du magst", "Wähle einen der neun Gegenstände, mit oder ohne Buzzer, dazu Sprungkraft sowie Länge, Steifheit und Farbe des Seils. Alles wirkt sofort."]
    ],
    "list": [
     ["Tischtennisball", "wiegt kaum etwas, springt gut, die Luft bremst ihn schnell"],
@@ -231,9 +241,10 @@
     ["Läuft es unter Ubuntu und Fedora mit GNOME?", "Ja, seit Version 1.1. Das Symbol in der Leiste braucht dort die Erweiterung AppIndicator Support. Bei Ubuntu ist sie dabei, bei Fedora nicht."],
     ["Der Ball ist weg. Wie bekomme ich ihn zurück?", "Klicke auf das Symbol in der Leiste, und der Ball ist wieder da. Siehst du kein Symbol, starte Ropeball einfach noch einmal."],
     ["Stört der Ball beim Arbeiten?", "Klicks neben den Ball gehen an die Fenster darunter. Ein Klick auf das Symbol in der Leiste blendet ihn jederzeit aus, ein weiterer wieder ein."],
+    ["Kann ich die Buzzer ausschalten?", "Ja, in den Einstellungen. Dann hängt der Ball weiter rechts statt in der Mitte des Bildschirms."],
     ["Ist der Ball auch bei Filmen zu sehen?", "Unter GNOME und auf X11-Desktops bleibt er auch über Vollbildfenstern sichtbar. Blende ihn für einen Film aus oder beende ihn."],
     ["Funktioniert es mit mehreren Bildschirmen oder Touchscreen?", "Der Ball bleibt auf einem Bildschirm. Touchscreens werden nicht unterstützt."],
-    ["Sammelt die App Daten?", "Nein. Sie geht nur ins Internet, wenn du im Menü des Symbols „Update“ wählst: Dann fragt sie GitHub nach der Nummer der neuesten Version. Sie lädt und installiert nichts."]
+    ["Sammelt die App Daten?", "Nein. Sie geht nur ins Internet, wenn du im Menü des Symbols „Auf Updates prüfen“ wählst: Dann fragt sie GitHub nach der Nummer der neuesten Version. Sie lädt und installiert nichts."]
    ]
   }
  }
