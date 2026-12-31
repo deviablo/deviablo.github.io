@@ -27,10 +27,10 @@
    "Kalender in der Wochenansicht, daneben die offenen Aufgaben",
    "Planung eines Sprints: links das Backlog, daneben eine Spalte für jede Person",
    "Kalender im dunklen Design, mit Aufgaben zum Einplanen",
-   "Rückblick am letzten Tag: 5 von 8 Aufgaben geschafft, Dauerbrenner und die letzten fünf Sprints",
+   "Rückblick am letzten Tag: 5 von 8 Aufgaben geschafft, der Stand je Projekt und die letzten fünf Sprints",
    "Gemeinsames Postfach mit einer übernommenen E-Mail",
    "Laufender Sprint mit erledigten und offenen Aufgaben",
-   "Geteilte Notiz mit Überschrift und Liste",
+   "Geteilte Notiz mit einem Link zu einer anderen Notiz und zwei angehängten Dateien",
    "Einstellungen zum Installieren als App auf allen Geräten",
    "Kalender am Handy als fortlaufende Tagesliste",
    "Aufgaben am Handy",
@@ -52,8 +52,8 @@
        "ticks": ["Serien an den Wochentagen, die du wählst, Erinnerungen und Zeit davor und danach", "Gäste per E-Mail einladen, sie antworten über einen Link", "Terminlinks, über die sich andere selbst einen freien Termin buchen", "Homeoffice und Abwesenheit ohne Angabe von Gründen, für ein paar Stunden, einen Tag oder mehrere auf einmal", "„Deine Woche“ zeigt, wie sich deine Zeit auf Termine und Aufgaben verteilt, und nur du siehst das", "Abonnierte Kalender, Geburtstage und deutsche Feiertage je Bundesland"]},
       {"h": "Aufgaben", "p": "Eine gemeinsame Sammlung und für jede Person eine Spalte. Wie der Rhythmus dahinter funktioniert, steht im nächsten Kapitel.", "img": "myworkspace-tasks.jpg",
        "ticks": ["Projekte mit eigener Farbe: Backlog danach filtern und die offene Zeit je Projekt sehen", "Gelöschte Projekte bleiben mit ihren offenen Aufgaben sechs Monate im Archiv", "Sprints über eine oder zwei Wochen", "Sonstige Aufgaben, die nur dir gehören, wie ein persönliches Backlog"]},
-      {"h": "Notizen", "p": "Nur für dich oder geteilt, mit Überschriften, Bildern und Tabellen.", "img": "myworkspace-notes.jpg",
-       "ticks": ["Geteilte Notizen könnt ihr zusammen bearbeiten", "Aus markiertem Text wird eine Aufgabe", "Anpinnen, und ein Papierkorb für Gelöschtes"]}
+      {"h": "Notizen", "p": "Nur für dich oder geteilt, mit Überschriften, Bildern, Tabellen und Dateien.", "img": "myworkspace-notes.jpg",
+       "ticks": ["Dateien bis 25 MB einfach hineinziehen, PDF, Bilder und Texte lassen sich gleich ansehen", "Notizen verlinken: „[[“ tippen und eine aussuchen. Unten steht, wo sie verlinkt ist", "Geteilte Notizen könnt ihr alle bearbeiten, immer eine Person zur Zeit, damit nichts verloren geht", "Aus markiertem Text wird eine Aufgabe", "Anpinnen, und ein Papierkorb für Gelöschtes"]}
      ]},
      {"grid": [
       ["Kontakte", "Deine eigenen und die jedes gemeinsamen Postfachs. Sie füllen sich von selbst aus deinen E-Mails."],
@@ -76,7 +76,7 @@
        "why": ["Warum gemeinsam?", "Weil dann jeder zugestimmt hat und niemand etwas zugeschoben bekommt."]},
       {"nr": 2, "h": "Jeder für sich erledigen", "p": "Du ziehst deine Aufgaben in deinen Kalender, dorthin, wo du wirklich Zeit hast. Bleibt etwas liegen, wandert es von selbst zurück und du planst es neu ein.", "img": "myworkspace-dark.jpg",
        "why": ["Warum in den Kalender?", "Eine Liste sagt nur, was zu tun ist. Erst Tag, Uhrzeit und Dauer zeigen, ob es überhaupt passt."]},
-      {"nr": 3, "h": "Gemeinsam abschließen", "p": "Am letzten Tag seht ihr zusammen, was geschafft ist, was schon länger wartet und wie die letzten fünf Sprints liefen. Offenes geht oben ins Backlog zurück und wird neu verteilt.", "img": "myworkspace-review.jpg",
+      {"nr": 3, "h": "Gemeinsam abschließen", "p": "Am letzten Tag seht ihr zusammen, was geschafft ist, wie weit jedes Projekt gekommen ist und wie die letzten fünf Sprints liefen. Offenes geht oben ins Backlog zurück und wird neu verteilt.", "img": "myworkspace-review.jpg",
        "why": ["Warum fragt niemand nach Gründen?", "Eine Auswahl „Warum blieb es liegen?“ wirkt wie eine Rechtfertigung. Das gehört ins Gespräch, nicht in ein Formular."]}
      ]},
      {"h": "Warum es genau so ist"},
@@ -197,10 +197,10 @@
    "Calendar in the week view, with the open tasks next to it",
    "Planning a sprint: the backlog on the left, next to it a column for each person",
    "Calendar in the dark design, with tasks ready to be planned",
-   "Review on the last day: 5 of 8 tasks achieved, what is still waiting and the last five sprints",
+   "Review on the last day: 5 of 8 tasks achieved, progress in each project and the last five sprints",
    "Shared mailbox with an email somebody has taken over",
    "A running sprint with finished and open tasks",
-   "Shared note with a heading and a list",
+   "Shared note with a link to another note and two attached files",
    "Settings for installing the app on all devices",
    "Calendar on a phone as a continuous list of days",
    "Tasks on a phone",
@@ -222,8 +222,8 @@
        "ticks": ["Series on the weekdays you choose, reminders, and time before and after", "Invite guests by email, they reply through a link", "Booking links that let others pick a free slot themselves", "Working from home and absence without giving a reason, for a few hours, one day or several in one go", "“Your week” shows how your time is split between events and tasks, and only you can see it", "Subscribed calendars, birthdays and German public holidays by state"]},
       {"h": "Tasks", "p": "One shared collection and a column for each person. The next chapter explains the rhythm behind it.", "img": "myworkspace-tasks.jpg",
        "ticks": ["Projects with their own colour: filter the backlog by project and see the open time for each", "Deleted projects stay in the archive for six months together with their open tasks", "Sprints of one or two weeks", "Other tasks that belong only to you, like a personal backlog"]},
-      {"h": "Notes", "p": "Just for you or shared, with headings, images and tables.", "img": "myworkspace-notes.jpg",
-       "ticks": ["Edit shared notes together", "Selected text becomes a task", "Pin what matters, and a bin for what you deleted"]}
+      {"h": "Notes", "p": "Just for you or shared, with headings, images, tables and files.", "img": "myworkspace-notes.jpg",
+       "ticks": ["Drag in files of up to 25 MB, and view PDFs, images and text files right away", "Link notes: type “[[” and pick one. Below a note you see where it is linked", "Everyone can edit a shared note, one person at a time, so nothing gets lost", "Selected text becomes a task", "Pin what matters, and a bin for what you deleted"]}
      ]},
      {"grid": [
       ["Contacts", "Your own and those of each shared mailbox. They fill themselves from your emails."],
@@ -246,7 +246,7 @@
        "why": ["Why together?", "Because then everyone has agreed, and nobody has work pushed onto them."]},
       {"nr": 2, "h": "Get things done individually", "p": "You drag your tasks into your calendar, to where you really have time. If something is left undone, it moves back by itself and you plan it again.", "img": "myworkspace-dark.jpg",
        "why": ["Why into the calendar?", "A list only says what needs doing. Only a day, a time and a duration show whether it fits at all."]},
-      {"nr": 3, "h": "Wrap up together", "p": "On the last day you look together at what got done, what has been waiting for a while and how the last five sprints went. Open tasks return to the top of the backlog and are handed out again.", "img": "myworkspace-review.jpg",
+      {"nr": 3, "h": "Wrap up together", "p": "On the last day you look together at what got done, how far each project has come and how the last five sprints went. Open tasks return to the top of the backlog and are handed out again.", "img": "myworkspace-review.jpg",
        "why": ["Why does nobody ask for reasons?", "A list asking “Why was this left undone?” feels like having to justify yourself. That belongs in a conversation, not in a form."]}
      ]},
      {"h": "Why it is made this way"},
