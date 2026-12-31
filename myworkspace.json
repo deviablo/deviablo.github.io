@@ -47,7 +47,7 @@
     "blocks": [
      {"rows": [
       {"h": "E-Mail", "p": "Deine eigenen Postfächer und gemeinsame wie info@, übersichtlich als Unterhaltungen.", "img": "myworkspace-mail.jpg",
-       "ticks": ["Bei gemeinsamen Postfächern steht an jeder Mail, wer dran ist", "„Übernehmen“ und „Erledigt“ gelten für alle", "Mit einem Klick wird aus einer Mail eine Aufgabe oder ein Termin", "Regeln sortieren neue Mails von selbst in Ordner"]},
+       "ticks": ["Bei gemeinsamen Postfächern steht an jeder E-Mail, wer dran ist", "„Übernehmen“ und „Erledigt“ gelten für alle", "Mit einem Klick wird aus einer E-Mail eine Aufgabe oder ein Termin", "Regeln sortieren neue E-Mails von selbst in Ordner"]},
       {"h": "Kalender", "p": "Woche, Monat und am Handy eine fortlaufende Tagesliste. Deine Aufgaben warten gleich daneben.", "img": "myworkspace-calendar.jpg",
        "ticks": ["Serien an den Wochentagen, die du wählst, Erinnerungen und Zeit davor und danach", "Gäste per E-Mail einladen, sie antworten über einen Link", "Terminlinks, über die sich andere selbst einen freien Termin buchen", "Homeoffice und Abwesenheit ohne Angabe von Gründen, für ein paar Stunden, einen Tag oder mehrere auf einmal", "„Deine Woche“ zeigt, wie sich deine Zeit auf Termine und Aufgaben verteilt, und nur du siehst das", "Abonnierte Kalender, Geburtstage und deutsche Feiertage je Bundesland"]},
       {"h": "Aufgaben", "p": "Eine gemeinsame Sammlung und für jede Person eine Spalte. Wie der Rhythmus dahinter funktioniert, steht im nächsten Kapitel.", "img": "myworkspace-tasks.jpg",
@@ -56,7 +56,7 @@
        "ticks": ["Geteilte Notizen könnt ihr zusammen bearbeiten", "Aus markiertem Text wird eine Aufgabe", "Anpinnen, und ein Papierkorb für Gelöschtes"]}
      ]},
      {"grid": [
-      ["Kontakte", "Ein eigenes Adressbuch und eines je gemeinsamem Postfach. Es füllt sich von selbst aus deinen Mails."],
+      ["Kontakte", "Deine eigenen und die jedes gemeinsamen Postfachs. Sie füllen sich von selbst aus deinen E-Mails."],
       ["Suche", "Findet alles, egal in welchem Bereich."],
       ["Deutsch und Englisch", "Jede Person wählt ihre Sprache. Gäste sehen die ihres Browsers."]
      ]}
@@ -96,12 +96,12 @@
      {"phones": ["myworkspace-phone-calendar.jpg", "myworkspace-phone-tasks.jpg", "myworkspace-phone-mail.jpg"]},
      {"grid": [
       ["Fürs Handy eigens gemacht", "Keine verkleinerte Seite: eine Tagesliste statt der Wochenansicht, alle Aufgaben an einem Ort und die Leiste unten beim Daumen."],
-      ["Mitteilungen", "Erinnerungen, Einladungen, Buchungen und auf Wunsch neue Mails, auch wenn die App geschlossen ist."],
+      ["Mitteilungen", "Erinnerungen, Einladungen, Buchungen und auf Wunsch neue E-Mails, auch wenn die App geschlossen ist."],
       ["Hell und dunkel", "Folgt der Einstellung deines Geräts."]
      ]},
      {"rows": [
       {"h": "Wie ein Programm des Geräts", "p": "Als App hat My Workspace ein eigenes Fenster und ein eigenes Icon in der Farbe, die du für deinen Workspace gewählt hast.", "img": "myworkspace-app.jpg",
-       "ticks": ["Schnellzugriffe über das Icon", "Zahl der ungelesenen Mails am Icon, wo das System es erlaubt", "Auf Linux, iPhone und Android schon auf echten Geräten installiert"]}
+       "ticks": ["Schnellzugriffe über das Icon", "Zahl der ungelesenen E-Mails am Icon, wo das System es erlaubt", "Auf Linux, iPhone und Android schon auf echten Geräten installiert"]}
      ]},
      {"note": "Ehrlich gesagt: Ohne Netz zeigt die App nur einen Hinweis. Dafür speichert sie auch keine Daten auf dem Gerät."}
     ]
@@ -132,11 +132,11 @@
      ]},
      {"grid": [
       ["Verschlüsselt gespeichert", "Die Passwörter deiner Postfächer und alle Sicherungen liegen verschlüsselt auf deinem Webspace."],
-      ["Mails hinter Glas", "Sie erscheinen in einem abgeschotteten Rahmen ohne Skripte. Bilder von fremden Servern lädt der Workspace erst, wenn du es erlaubst."],
+      ["E-Mails hinter Glas", "Sie erscheinen in einem abgeschotteten Rahmen ohne Skripte. Bilder von fremden Servern lädt der Workspace erst, wenn du es erlaubst."],
       ["Gefälschte Absender", "Bestätigt dein Mailanbieter einen Absender nicht, fehlt sein Bild, und fremde Bilder bleiben aus, auch wenn du sie sonst immer lädst."],
       ["Privat bleibt privat", "Für andere steht dort nur „Beschäftigt“. Der Server gibt ihnen den Rest gar nicht erst heraus."],
       ["Updates im Browser", "Nie von allein, und vorher wird alles gesichert. 30 Tage lang kommst du mit einem Klick zurück."],
-      ["Jede Nacht eine Sicherung", "Von allem im Workspace. Zurückholen und Umziehen geht im Browser."],
+      ["Jede Nacht eine Sicherung", "Von allem im Workspace. Wiederherstellen und Umziehen geht im Browser."],
       ["Zwei Sicherheitsstufen", "Du wählst bei der Installation. Bei der höchsten kommt der Webserver an Programm und Daten gar nicht erst heran."],
       ["Niemand schaut zu", "Keine Werbung, kein Tracking, kein Konto bei einem fremden Dienst."]
      ]},
@@ -156,7 +156,7 @@
       ["Webspace mit PHP 8.4", "Bei den meisten Anbietern im Kundenmenü einstellbar."],
       ["Eine leere Datenbank", "MariaDB ab 10.5 oder MySQL ab 8.0. Ist bei fast jedem Webspace dabei."],
       ["Eine Domain oder Subdomain", "Mit Zertifikat, das gibt es meist kostenlos mit einem Klick."],
-      ["Einen Cronjob", "Er ruft jede Minute eine Adresse auf, damit Mails auch ankommen, wenn niemand angemeldet ist. Der Assistent zeigt dir, welche."]
+      ["Einen Cronjob", "Er ruft jede Minute eine Adresse auf, damit E-Mails auch ankommen, wenn niemand angemeldet ist. Der Assistent zeigt dir, welche."]
      ]},
      {"h": {"soon": "In etwa zehn Minuten eingerichtet, sobald das Paket da ist", "released": "In etwa zehn Minuten eingerichtet"}},
      {"steps": [
@@ -226,7 +226,7 @@
        "ticks": ["Edit shared notes together", "Selected text becomes a task", "Pin what matters, and a bin for what you deleted"]}
      ]},
      {"grid": [
-      ["Contacts", "An address book of your own and one for each shared mailbox. It fills itself from your emails."],
+      ["Contacts", "Your own and those of each shared mailbox. They fill themselves from your emails."],
       ["Search", "Finds everything, whichever area it is in."],
       ["English and German", "Everyone picks their own language. Guests see the one of their browser."]
      ]}
@@ -349,7 +349,7 @@
    ["Does the workspace connect to other services?", "Only to your mail servers and the calendars you subscribe to, and to the delivery services of Google, Apple, Mozilla or Microsoft if you switch on notifications. Notifications are encrypted. Once a day it asks GitHub for the number of the newest version. It sends nothing about itself, and like any website GitHub only sees the IP address of your web space. An admin can switch this off. During the installation the assistant briefly checks the connection to a mail server without sending anything."],
    ["Do I have to get anything from an app store?", "No. You open your workspace in the browser and install it from there. On an iPhone you use “Share” and “Add to Home Screen”."],
    ["Does it work without the internet?", "No. Without a network the app only shows a note. No data is stored on the device."],
-   ["What if I change my provider?", "You download a backup and choose it during the installation on the new web space. All logins stay valid."],
+   ["What if I change my provider?", "You download a backup and choose it during the installation on the new web space. Everyone can still sign in as before."],
    ["Where do I get updates?", "Please only take them from this page or from GitHub. The workspace recognises incomplete or damaged files by a checksum. It cannot tell who made a file, though. So do not install anything that somebody sends you."],
    ["Can I undo an update?", "Yes, for 30 days with one click. Everything is backed up before each update, and nothing installs itself."],
    ["Who is it not made for?", "Teams of more than ten people, and anyone who wants to measure the workload or performance of individuals."]
