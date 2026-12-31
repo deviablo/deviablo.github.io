@@ -1,19 +1,19 @@
 {
  "images": [
-  ["myworkspace-calendar.jpg", 1280, 800],
-  ["myworkspace-plan.jpg", 1280, 800],
-  ["myworkspace-dark.jpg", 1280, 800],
-  ["myworkspace-review.jpg", 1280, 800],
-  ["myworkspace-mail.jpg", 1280, 800],
-  ["myworkspace-tasks.jpg", 1280, 800],
-  ["myworkspace-notes.jpg", 1280, 800],
-  ["myworkspace-app.jpg", 1280, 800],
-  ["myworkspace-phone-calendar.jpg", 683, 1477],
-  ["myworkspace-phone-tasks.jpg", 683, 1477],
-  ["myworkspace-phone-mail.jpg", 683, 1477],
-  ["myworkspace-solo.jpg", 1280, 800],
-  ["myworkspace-settings.jpg", 1280, 800],
-  ["myworkspace-signin.jpg", 1280, 800]
+  ["myworkspace-calendar.jpg", 2160, 1350],
+  ["myworkspace-plan.jpg", 2160, 1350],
+  ["myworkspace-dark.jpg", 2160, 1350],
+  ["myworkspace-review.jpg", 2160, 1350],
+  ["myworkspace-mail.jpg", 2160, 1350],
+  ["myworkspace-tasks.jpg", 2160, 1350],
+  ["myworkspace-notes.jpg", 2160, 1350],
+  ["myworkspace-app.jpg", 2160, 1350],
+  ["myworkspace-phone-calendar.jpg", 750, 1624],
+  ["myworkspace-phone-tasks.jpg", 750, 1624],
+  ["myworkspace-phone-mail.jpg", 750, 1624],
+  ["myworkspace-solo.jpg", 2160, 1350],
+  ["myworkspace-settings.jpg", 2160, 1350],
+  ["myworkspace-signin.jpg", 2160, 1350]
  ],
  "de": {
   "name": "My Workspace",
