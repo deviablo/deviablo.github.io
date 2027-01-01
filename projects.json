@@ -6,7 +6,7 @@
   "web": true,
   "public": true,
   "released": true,
-  "version": "1.0.7",
+  "version": "1.1.0",
   "category": "BusinessApplication",
   "license": "https://www.gnu.org/licenses/agpl-3.0.html"
  },
