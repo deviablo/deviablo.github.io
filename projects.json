@@ -178,7 +178,7 @@
   "package": "menuropeball", "menu": "Ropeball",
   "public": true,
   "released": true,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "category": "EntertainmentApplication",
   "images": [
    ["menuropeball-toys.png", 1800, 900],
@@ -189,12 +189,12 @@
    "name": "MenuRopeBall",
    "title": "MenuRopeBall: a ball on a rope for your Linux desktop",
    "lead": "A ball on a rope that hangs over your Linux desktop. Drag it, swing it, throw it, cut it off.",
-   "alt": ["The nine toys on their ropes, from table tennis ball to car tyre", "A basketball has hit a buzzer, confetti rains down", "Settings of MenuRopeBall"],
-   "short": ["Nine toys, each with its own physics", "Hit the buzzers and confetti rains down", "For GNOME, COSMIC, KDE Plasma and more"],
+   "alt": ["The nine toys on their ropes, from table tennis ball to car tyre", "A basketball has hit the buzzer, confetti rains down", "Settings of MenuRopeBall"],
+   "short": ["Nine toys, each with its own physics", "Hit the buzzer and confetti rains down", "For GNOME, COSMIC, KDE Plasma and more"],
    "features": [
     ["Nine toys", "From table tennis ball to car tyre, each with its own size and physics."],
     ["Drag and throw", "Hold the ball with the left mouse button and let go to throw it."],
-    ["Hit the buzzers", "Two red buzzers sit at the top, left or right edge of the screen. Hit one with the ball, and confetti rains down."],
+    ["Hit the buzzer", "A red buzzer sits at the top edge of the screen. Hit it with the ball, and confetti rains down."],
     ["Cut the rope", "A right click on the ball, and it drops and rolls out of the screen."],
     ["Your kind of rope", "Bounce, length, stiffness and colour are up to you."],
     ["Stays out of the way", "Clicks next to the ball go to the windows below."],
@@ -202,8 +202,8 @@
    ],
    "note": "Runs on COSMIC, GNOME, KDE Plasma, Sway and Hyprland, and on X11 desktops with transparent windows, for example Cinnamon and Xfce. It has been tried on COSMIC and with the window manager of GNOME 50.",
    "gallery": [
-    ["Aim, let go, confetti", "Pull the ball back, aim and let go. A buzzer flings the ball away, and if the same shot hits the second one too, there is three times as much confetti. Hits in a row are counted. If you cut the rope in flight and still hit, the confetti is golden."],
-    ["Set it up the way you like it", "Choose one of the nine toys, with or without buzzers, and how bouncy the ball and how long, stiff and colourful the rope should be. Everything takes effect at once."]
+    ["Aim, let go, confetti", "Pull the ball back, aim and let go. After a hit the buzzer moves to another spot, and the rope glides along the edge with it, so you can reach it with every ball. Hits in a row are counted. If you cut the rope in flight and still hit, the confetti is golden."],
+    ["Set it up the way you like it", "Choose one of the nine toys, with or without the buzzer, and how bouncy the ball and how long, stiff and colourful the rope should be. Everything takes effect at once."]
    ],
    "list": [
     ["Table tennis ball", "hardly weighs anything, jumps well, the air stops it soon"],
@@ -220,7 +220,7 @@
     ["Does it run on Ubuntu and Fedora with GNOME?", "Yes, since version 1.1. The icon in the panel needs the extension AppIndicator Support there. Ubuntu has it built in, Fedora does not."],
     ["The ball is gone. How do I get it back?", "Click the icon in the panel, and the ball is back. If you see no icon, simply start Ropeball again."],
     ["Does the ball get in the way while I work?", "Clicks next to the ball go to the windows below. A click on the icon in the panel hides it at any time, another click shows it again."],
-    ["Can I switch the buzzers off?", "Yes, in the settings. Then the ball hangs farther to the right instead of in the middle of the screen."],
+    ["Can I switch the buzzer off?", "Yes, in the settings. Then the rope stays at the right of the screen instead of moving along with the buzzer."],
     ["Is the ball visible during films?", "On GNOME and X11 desktops it also stays above full-screen windows. Hide it or quit it for a film."],
     ["Does it work with several screens or a touchscreen?", "The ball stays on one screen. Touchscreens are not supported."],
     ["Does the app collect data?", "No. It only goes online when you choose “Check for updates” in the menu of the icon: then it asks GitHub for the number of the newest version. It does not download or install anything."]
@@ -230,12 +230,12 @@
    "name": "MenuRopeBall",
    "title": "MenuRopeBall: ein Ball am Seil für deinen Linux-Desktop",
    "lead": "Ein Ball am Seil, der über deinem Linux-Desktop hängt. Zieh ihn, schwing ihn, wirf ihn, schneide ihn ab.",
-   "alt": ["Die neun Gegenstände an ihren Seilen, vom Tischtennisball bis zum Autoreifen", "Ein Basketball hat einen Buzzer getroffen, es regnet Konfetti", "Einstellungen von MenuRopeBall"],
-   "short": ["Neun Gegenstände mit eigener Physik", "Triff die Buzzer, dann regnet es Konfetti", "Für GNOME, COSMIC, KDE Plasma und mehr"],
+   "alt": ["Die neun Gegenstände an ihren Seilen, vom Tischtennisball bis zum Autoreifen", "Ein Basketball hat den Buzzer getroffen, es regnet Konfetti", "Einstellungen von MenuRopeBall"],
+   "short": ["Neun Gegenstände mit eigener Physik", "Triff den Buzzer, dann regnet es Konfetti", "Für GNOME, COSMIC, KDE Plasma und mehr"],
    "features": [
     ["Neun Gegenstände", "Vom Tischtennisball bis zum Autoreifen, jeder mit eigener Größe und Physik."],
     ["Ziehen und werfen", "Mit der linken Maustaste festhalten und zum Werfen loslassen."],
-    ["Triff die Buzzer", "Zwei rote Buzzer sitzen oben, links oder rechts am Bildschirmrand. Triffst du einen mit dem Ball, regnet es Konfetti."],
+    ["Triff den Buzzer", "Ein roter Buzzer sitzt am oberen Bildschirmrand. Triffst du ihn mit dem Ball, regnet es Konfetti."],
     ["Seil durchschneiden", "Ein Rechtsklick auf den Ball, und er fällt und rollt aus dem Bildschirm."],
     ["Dein Seil", "Sprungkraft, Länge, Steifheit und Farbe bestimmst du."],
     ["Stört nicht", "Klicks neben den Ball gehen an die Fenster darunter."],
@@ -243,7 +243,7 @@
    ],
    "note": "Läuft unter COSMIC, GNOME, KDE Plasma, Sway und Hyprland sowie auf X11-Desktops mit durchsichtigen Fenstern, zum Beispiel Cinnamon und Xfce. Ausprobiert ist es unter COSMIC und mit dem Fenstermanager von GNOME 50.",
    "gallery": [
-    ["Zielen, loslassen, Konfetti", "Zieh den Ball zurück, ziele und lass los. Ein Buzzer schleudert den Ball weiter, und trifft derselbe Schuss auch den zweiten, gibt es dreimal so viel Konfetti. Treffer in Folge werden gezählt. Schneidest du im Flug das Seil durch und triffst trotzdem, ist das Konfetti golden."],
+    ["Zielen, loslassen, Konfetti", "Zieh den Ball zurück, ziele und lass los. Nach einem Treffer wandert der Buzzer an eine andere Stelle, und das Seil gleitet am Rand mit. So erreichst du ihn mit jedem Ball. Treffer in Folge werden gezählt. Schneidest du im Flug das Seil durch und triffst trotzdem, ist das Konfetti golden."],
     ["Stell es dir ein, wie du magst", "Wähle einen der neun Gegenstände, mit oder ohne Buzzer, dazu Sprungkraft sowie Länge, Steifheit und Farbe des Seils. Alles wirkt sofort."]
    ],
    "list": [
@@ -261,7 +261,7 @@
     ["Läuft es unter Ubuntu und Fedora mit GNOME?", "Ja, seit Version 1.1. Das Symbol in der Leiste braucht dort die Erweiterung AppIndicator Support. Bei Ubuntu ist sie dabei, bei Fedora nicht."],
     ["Der Ball ist weg. Wie bekomme ich ihn zurück?", "Klicke auf das Symbol in der Leiste, und der Ball ist wieder da. Siehst du kein Symbol, starte Ropeball einfach noch einmal."],
     ["Stört der Ball beim Arbeiten?", "Klicks neben den Ball gehen an die Fenster darunter. Ein Klick auf das Symbol in der Leiste blendet ihn jederzeit aus, ein weiterer wieder ein."],
-    ["Kann ich die Buzzer ausschalten?", "Ja, in den Einstellungen. Dann hängt der Ball weiter rechts statt in der Mitte des Bildschirms."],
+    ["Kann ich den Buzzer ausschalten?", "Ja, in den Einstellungen. Dann bleibt das Seil rechts am Rand hängen, statt mit dem Buzzer mitzuwandern."],
     ["Ist der Ball auch bei Filmen zu sehen?", "Unter GNOME und auf X11-Desktops bleibt er auch über Vollbildfenstern sichtbar. Blende ihn für einen Film aus oder beende ihn."],
     ["Funktioniert es mit mehreren Bildschirmen oder Touchscreen?", "Der Ball bleibt auf einem Bildschirm. Touchscreens werden nicht unterstützt."],
     ["Sammelt die App Daten?", "Nein. Sie geht nur ins Internet, wenn du im Menü des Symbols „Auf Updates prüfen“ wählst: Dann fragt sie GitHub nach der Nummer der neuesten Version. Sie lädt und installiert nichts."]
