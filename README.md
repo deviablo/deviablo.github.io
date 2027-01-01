@@ -2,11 +2,16 @@
 
 Source of <https://deviablo.github.io>, in English and German.
 
-- `projects.json`: the projects and all their texts
-- `myworkspace.json`: the texts of My Workspace, which has a page with sections of its own (`"web": true` and `"file"` in `projects.json`)
-- `hero.svg`: the picture on the start page
-- `build.py`: builds the pages, needs only Python 3.9 or later
-- `docs/`: the finished website, served by GitHub Pages
+| Path | What it is |
+| --- | --- |
+| `projects.json` | The projects in the order of the start page, with their texts |
+| `myworkspace.json` | The texts of My Workspace, which has a page with sections of its own |
+| `assets/` | Icons and screenshots |
+| `hero.svg`, `style.css` | The picture on the start page and the styles of all pages |
+| `build.py` | Builds the pages, needs only Python 3.9 or later |
+| `docs/` | The finished website, served by GitHub Pages. Never edit it by hand, every build replaces it |
+
+## Build
 
 ```sh
 python3 build.py                             # build docs/
@@ -14,8 +19,9 @@ python3 build.py --all                       # build preview/, also with project
 python3 -m http.server 8000 -d preview       # look at it on http://localhost:8000
 ```
 
-In `myworkspace.json`, `{"soon": …, "released": …}` holds two texts: the first is shown until `"released"` is true.
+## Change something
 
-In `projects.json`, `"public": true` shows a project, `"released": true` adds the download buttons. After a new release, raise `"version"` and build again.
-
-A screenshot such as `assets/myftp-server.de.png` replaces `myftp-server.png` on the German pages.
+- **New release of an app:** raise `"version"` in `projects.json` and build again. The download links follow from it.
+- **New project:** `"public": true` shows it, `"released": true` adds the download buttons.
+- **Page with sections of its own:** set `"web": true` and name the file with the texts in `"file"`. `block()` in `build.py` knows the kinds of blocks. In that file, `{"soon": …, "released": …}` holds two texts: the first is shown until `"released"` is true.
+- **Screenshots:** width and height are next to the file name. `myftp-server.de.png` replaces `myftp-server.png` on the German pages and needs the same size.

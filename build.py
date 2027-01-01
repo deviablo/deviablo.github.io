@@ -14,14 +14,14 @@ HUB = "https://github.com/deviablo"
 ALL = "--all" in sys.argv[1:]
 OUT = ROOT / ("preview" if ALL else "docs")
 projects = [p for p in json.loads((ROOT / "projects.json").read_text("utf-8")) if ALL or p["public"]]
+
 def pick(x, released):
-    """{"soon": …, "released": …} stands for one of two texts: before and after there is something to download."""
+    """Resolves {"soon": …, "released": …} to the text for before or after the first release."""
     if isinstance(x, dict):
         return x["released" if released else "soon"] if x.keys() == {"soon", "released"} else {k: pick(v, released) for k, v in x.items()}
     return [pick(v, released) for v in x] if isinstance(x, list) else x
 
 for p in projects:
-    # A project with a page of its own has its texts in a file of its own.
     if "file" in p:
         p |= pick(json.loads((ROOT / p["file"]).read_text("utf-8")), p["released"])
 WEB = any(p.get("web") for p in projects)
@@ -62,7 +62,6 @@ def zip_url(p):
     return f'{HUB}/{p["id"]}/releases/download/v{p["version"]}/{p["package"]}-{p["version"]}.zip'
 
 def buttons(p, lang, more=False):
-    """Both downloads side by side, and below them a text link."""
     t, hub = T[lang], f'{HUB}/{p["id"]}'
     link = (url(lang, p["id"] + "/"), t["more"]) if more else (hub, t["hub"])
     if p.get("web") and p["released"]:
@@ -92,6 +91,7 @@ def image(p, lang, i, lazy=True):
 
 def page(lang, path, title, desc, img, body, data=None, lic=None):
     t, other = T[lang], "de" if lang == "en" else "en"
+    # An escaped "<" keeps a text from closing the script element. chr(92): no backslash in f-strings before Python 3.12.
     ld = f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>' if data else ""
     html = f'''<!DOCTYPE html>
 <html lang="{lang}">
@@ -199,7 +199,7 @@ def own_page(p, lang):
 
 def detail(p, lang):
     t, d = T[lang], p[lang]
-    mint = p["id"] != "menuropeball"
+    mint = p["id"] != "menuropeball"  # Its own README does not list Linux Mint either.
     install = ""
     if p["released"]:
         deb, rpm, _ = files(p)
