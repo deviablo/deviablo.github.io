@@ -47,13 +47,13 @@
     "blocks": [
      {"rows": [
       {"h": "E-Mail", "p": "Deine eigenen Postfächer und gemeinsame wie info@, übersichtlich als Unterhaltungen.", "img": "myworkspace-mail.jpg",
-       "ticks": ["Bei gemeinsamen Postfächern steht an jeder E-Mail, wer dran ist", "„Übernehmen“ und „Erledigt“ gelten für alle", "Mit einem Klick wird aus einer E-Mail eine Aufgabe oder ein Termin", "Regeln sortieren neue E-Mails von selbst in Ordner"]},
+       "ticks": ["Bei gemeinsamen Postfächern steht an jeder E-Mail, wer dran ist", "„Übernehmen“ und „Erledigt“ gelten für alle", "Mit einem Klick wird aus einer E-Mail eine Aufgabe oder ein Termin", "Regeln sortieren neue E-Mails von selbst in Ordner", "Jedes private Postfach hat seine eigene Signatur, mit Logo, Farben und Links"]},
       {"h": "Kalender", "p": "Woche, Monat und am Handy eine fortlaufende Tagesliste. Deine Aufgaben warten gleich daneben.", "img": "myworkspace-calendar.jpg",
        "ticks": ["Serien an den Wochentagen, die du wählst, Erinnerungen und Zeit davor und danach", "Gäste per E-Mail einladen, sie antworten über einen Link", "Terminlinks, über die sich andere selbst einen freien Termin buchen", "Homeoffice und Abwesenheit ohne Angabe von Gründen, für ein paar Stunden, einen Tag oder mehrere auf einmal", "„Deine Woche“ zeigt, wie sich deine Zeit auf Termine und Aufgaben verteilt, und nur du siehst das", "Abonnierte Kalender, Geburtstage und deutsche Feiertage je Bundesland"]},
       {"h": "Aufgaben", "p": "Eine gemeinsame Sammlung und für jede Person eine Spalte. Wie der Rhythmus dahinter funktioniert, steht im nächsten Kapitel.", "img": "myworkspace-tasks.jpg",
        "ticks": ["Projekte mit eigener Farbe: Backlog danach filtern und die offene Zeit je Projekt sehen", "Gelöschte Projekte bleiben mit ihren offenen Aufgaben sechs Monate im Archiv", "Sprints über eine oder zwei Wochen", "Sonstige Aufgaben, die nur dir gehören, wie ein persönliches Backlog"]},
-      {"h": "Notizen", "p": "Nur für dich oder geteilt, mit Überschriften, Bildern, Tabellen und Dateien.", "img": "myworkspace-notes.jpg",
-       "ticks": ["Dateien bis 25 MB einfach hineinziehen, PDF, Bilder und Texte lassen sich gleich ansehen", "Notizen verlinken: „[[“ tippen und eine aussuchen. Unten steht, wo sie verlinkt ist", "Geteilte Notizen könnt ihr alle bearbeiten, immer eine Person zur Zeit, damit nichts verloren geht", "Aus markiertem Text wird eine Aufgabe", "Anpinnen, und ein Papierkorb für Gelöschtes"]}
+      {"h": "Notizen", "p": "Nur für dich oder geteilt, mit Überschriften, Farben, Bildern, Tabellen und Dateien.", "img": "myworkspace-notes.jpg",
+       "ticks": ["Dateien bis 25 MB einfach hineinziehen, PDF, Bilder und Texte lassen sich gleich ansehen", "Notizen verlinken: „[[“ tippen und eine aussuchen. Unten steht, wo sie verlinkt ist", "Geteilte Notizen könnt ihr alle bearbeiten, immer eine Person zur Zeit, damit nichts verloren geht", "Aus markiertem Text wird eine Aufgabe", "Programmcode bekommt einen eigenen Bereich und lässt sich mit einem Knopf kopieren", "Anpinnen, und ein Papierkorb für Gelöschtes"]}
      ]},
      {"grid": [
       ["Kontakte", "Deine eigenen und die jedes gemeinsamen Postfachs. Sie füllen sich von selbst aus deinen E-Mails."],
@@ -95,7 +95,7 @@
     "blocks": [
      {"phones": ["myworkspace-phone-calendar.jpg", "myworkspace-phone-tasks.jpg", "myworkspace-phone-mail.jpg"]},
      {"grid": [
-      ["Fürs Handy eigens gemacht", "Keine verkleinerte Seite: eine Tagesliste statt der Wochenansicht, alle Aufgaben an einem Ort und die Leiste unten beim Daumen."],
+      ["Fürs Handy eigens gemacht", "Keine verkleinerte Seite: eine Tagesliste statt der Wochenansicht, alle Aufgaben an einem Ort, und die wichtigsten Knöpfe liegen unten beim Daumen."],
       ["Mitteilungen", "Erinnerungen, Einladungen, Buchungen und auf Wunsch neue E-Mails, auch wenn die App geschlossen ist."],
       ["Hell und dunkel", "Folgt der Einstellung deines Geräts."]
      ]},
@@ -217,13 +217,13 @@
     "blocks": [
      {"rows": [
       {"h": "Email", "p": "Your own mailboxes and shared ones like info@, neatly arranged as conversations.", "img": "myworkspace-mail.jpg",
-       "ticks": ["In shared mailboxes every email shows who is handling it", "“Take over” and “Done” apply to everyone", "One click turns an email into a task or an event", "Rules sort new emails into folders by themselves"]},
+       "ticks": ["In shared mailboxes every email shows who is handling it", "“Take over” and “Done” apply to everyone", "One click turns an email into a task or an event", "Rules sort new emails into folders by themselves", "Every private mailbox has its own signature, with logo, colours and links"]},
       {"h": "Calendar", "p": "Week, month and, on your phone, a continuous list of days. Your tasks are waiting right next to it.", "img": "myworkspace-calendar.jpg",
        "ticks": ["Series on the weekdays you choose, reminders, and time before and after", "Invite guests by email, they reply through a link", "Booking links that let others pick a free slot themselves", "Working from home and absence without giving a reason, for a few hours, one day or several in one go", "“Your week” shows how your time is split between events and tasks, and only you can see it", "Subscribed calendars, birthdays and German public holidays by state"]},
       {"h": "Tasks", "p": "One shared collection and a column for each person. The next chapter explains the rhythm behind it.", "img": "myworkspace-tasks.jpg",
        "ticks": ["Projects with their own colour: filter the backlog by project and see the open time for each", "Deleted projects stay in the archive for six months together with their open tasks", "Sprints of one or two weeks", "Other tasks that belong only to you, like a personal backlog"]},
-      {"h": "Notes", "p": "Just for you or shared, with headings, images, tables and files.", "img": "myworkspace-notes.jpg",
-       "ticks": ["Drag in files of up to 25 MB, and view PDFs, images and text files right away", "Link notes: type “[[” and pick one. Below a note you see where it is linked", "Everyone can edit a shared note, one person at a time, so nothing gets lost", "Selected text becomes a task", "Pin what matters, and a bin for what you deleted"]}
+      {"h": "Notes", "p": "Just for you or shared, with headings, colours, images, tables and files.", "img": "myworkspace-notes.jpg",
+       "ticks": ["Drag in files of up to 25 MB, and view PDFs, images and text files right away", "Link notes: type “[[” and pick one. Below a note you see where it is linked", "Everyone can edit a shared note, one person at a time, so nothing gets lost", "Selected text becomes a task", "Code gets an area of its own and can be copied with one button", "Pin what matters, and a bin for what you deleted"]}
      ]},
      {"grid": [
       ["Contacts", "Your own and those of each shared mailbox. They fill themselves from your emails."],
@@ -265,7 +265,7 @@
     "blocks": [
      {"phones": ["myworkspace-phone-calendar.jpg", "myworkspace-phone-tasks.jpg", "myworkspace-phone-mail.jpg"]},
      {"grid": [
-      ["Made for the phone", "Not a shrunken page: a list of days instead of the week view, all tasks in one place and the bar at the bottom near your thumb."],
+      ["Made for the phone", "Not a shrunken page: a list of days instead of the week view, all tasks in one place, and the most important buttons at the bottom near your thumb."],
       ["Notifications", "Reminders, invitations, bookings and, if you like, new emails, even when the app is closed."],
       ["Light and dark", "Follows the setting of your device."]
      ]},
